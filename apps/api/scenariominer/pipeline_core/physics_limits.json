@@ -1,0 +1,35 @@
+{
+  "version": "1.2.0",
+  "g": 9.81,
+  "smooth_window_s": 0.5,
+  "smooth_poly": 2,
+  "min_moving_speed": 0.5,
+  "vehicle": {
+    "accel_max": 5.0,
+    "decel_max": 8.0,
+    "friction_mu": 0.8,
+    "jerk_max": 20.0,
+    "speed_jump_accel": 15.0
+  },
+  "pedestrian": {
+    "speed_max": 3.0,
+    "accel_max": 3.0,
+    "speed_jump_accel": 15.0
+  },
+  "position_jump_factor": 1.5,
+  "position_jump_margin_m": 0.5,
+  "carla_tracking_speed_error": 1.5,
+  "carla_tracking_ped_speed_error": 0.5,
+  "carla_tracking_duration_s": 0.5,
+  "carla_tracking_max_gap_s": 0.15,
+  "_sources": {
+    "accel_max, decel_max": "Cùng khoảng gia tốc hợp lý của detector (ACC_MAX = 5, ACC_MIN = -8 m/s²; Punzo et al. qua arXiv 2308.13839).",
+    "friction_mu": "Hệ số bám đường nhựa khô ~0,8; vòng tròn ma sát sqrt(a_long² + a_lat²) <= mu*g.",
+    "jerk_max": "Trần khả thi cho phanh/tăng tốc khẩn cấp; tính trên gia tốc đã làm mượt Savitzky-Golay.",
+    "speed_jump_accel": "Một tick có |dv|/dt lớn hơn mức này thì vượt mọi gia tốc xe thật: dấu hiệu tốc độ bị đặt thẳng.",
+    "pedestrian.speed_max": "Cùng PED_MAX_SPEED của detector (3 m/s).",
+    "carla_tracking_speed_error": "Ngưỡng bám tốc độ chính thức 1.5 m/s (~5.4 km/h) cho ô tô trong đô thị (5–15 m/s), đủ lọc nhiễu điều khiển PID nhỏ nhưng phát hiện kịp trượt tốc độ trên CARLA.",
+    "carla_tracking_ped_speed_error": "Ngưỡng bám tốc độ chính thức 0.5 m/s cho người đi bộ (R45), tương đương ~30–40% tốc độ đi bộ trung bình 1.2–1.5 m/s.",
+    "carla_tracking_duration_s": "Ngưỡng duy trì liên tục 0.5 giây (timestamp cuối trừ đầu, không cộng đoạn rời) để tránh cảnh báo giả do nhiễu tức thời từng tick."
+  }
+}

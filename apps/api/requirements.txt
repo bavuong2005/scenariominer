@@ -1,0 +1,15 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34
+pydantic>=2.10
+SQLAlchemy>=2.0
+psycopg[binary]>=3.2
+celery[redis]>=5.4
+# RealPipeline (pipeline_core): đọc AV2 parquet, chuẩn hóa, detector, sinh .xosc/.xodr
+numpy>=1.26
+pandas>=2.2
+pyarrow>=15
+scipy>=1.11
+matplotlib>=3.8          # chỉ dùng matplotlib.path cho point-in-polygon làn/vạch qua đường, không vẽ
+scenariogeneration>=0.16,<0.17
+anthropic>=2.12            # param_assist (R47), import khi gọi LLM
+xgboost-cpu>=3.4,<4       # model ML của detector (R25a), import khi chạy luật nới lỏng + ML

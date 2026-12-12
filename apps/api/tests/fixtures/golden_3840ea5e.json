@@ -1,0 +1,157 @@
+{
+ "scene_id": "3840ea5e-d050-4f75-ad39-bd328a9026f4",
+ "source": "run01_batch.py + 03_scenario_export.ipynb (d:/Data pipeline), chạy T0 2026-11-20",
+ "events": [
+  {
+   "detector": {
+    "event_type": "cut_in",
+    "actor_id": "83816",
+    "other_id": "AV",
+    "t_start": 1,
+    "t_end": 31,
+    "near_edge": true,
+    "gap_at_cut_in": 16.163773323953457
+   },
+   "logical": {
+    "ego_id": "AV",
+    "ego_synthetic": false,
+    "f0": 0,
+    "f1": 51,
+    "duration": 5.1,
+    "gap0": 16.438721270276975,
+    "lat0": 2.7558256087101367,
+    "ego_v0": 5.678303060593109,
+    "actor_v0": 12.99559590051633,
+    "t_event": 0.1,
+    "event_dur": 3.1,
+    "curved": false,
+    "lc_start": 0.8,
+    "lc_duration": 2.0
+   },
+   "sim_windows_esmini_3_11": {
+    "xml_valid": true,
+    "sim_ok": true,
+    "rmse_lon": 3.457439823715721,
+    "rmse_lat": 0.6170611177808265
+   }
+  },
+  {
+   "detector": {
+    "event_type": "hard_braking",
+    "actor_id": "83816",
+    "other_id": null,
+    "t_start": 30,
+    "t_end": 35,
+    "near_edge": false,
+    "min_accel": -3.251583745971878,
+    "v_start": 6.450627379864836,
+    "v_end": 3.535824919236298
+   },
+   "logical": {
+    "ego_id": "AV",
+    "ego_synthetic": false,
+    "f0": 10,
+    "f1": 55,
+    "duration": 4.5,
+    "gap0": 16.810200076532062,
+    "lat0": 2.2332842606339245,
+    "ego_v0": 10.628013534265474,
+    "actor_v0": 10.376203391724832,
+    "t_event": 2.0,
+    "event_dur": 0.6,
+    "curved": false,
+    "brake_v_start": 5.859327120226953,
+    "brake_v_end": 4.20790070368411,
+    "brake_decel": 2.7523773609047395
+   },
+   "sim_windows_esmini_3_11": {
+    "xml_valid": true,
+    "sim_ok": true,
+    "rmse_lon": 1.0633131773111268,
+    "rmse_lat": 0.8611262973571299
+   }
+  },
+  {
+   "detector": {
+    "event_type": "pedestrian_crossing",
+    "actor_id": "85235",
+    "other_id": null,
+    "t_start": 15,
+    "t_end": 81,
+    "near_edge": false,
+    "v_ped": 1.3454585042655312,
+    "displacement": 8.806511603279537
+   },
+   "logical": {
+    "ego_id": null,
+    "ego_synthetic": true,
+    "f0": 1,
+    "f1": 81,
+    "duration": 8.0,
+    "gap0": 35.0,
+    "lat0": -3.5,
+    "ego_v0": 8.0,
+    "actor_v0": 1.3530470448748737,
+    "t_event": 1.4,
+    "event_dur": 6.7,
+    "curved": true,
+    "ped_v": 1.3454585042655312,
+    "ped_dir": 1.0
+   },
+   "sim_windows_esmini_3_11": {
+    "xml_valid": true,
+    "sim_ok": true,
+    "rmse_lon": 1.1073276640432839,
+    "rmse_lat": 0.8784486255065351
+   },
+   "sim_esmini_3_11_generator_2_2": {
+    "note": "R41 + R42: người đi bộ đi từ t = 0 theo đường đi log (generator 2.2.0); đo bằng esmini 3.11.0 Linux trong image api, 2026-11-28",
+    "xml_valid": true,
+    "sim_ok": true,
+    "rmse_lon": 0.0492,
+    "rmse_lat": 0.1583
+   }
+  },
+  {
+   "detector": {
+    "event_type": "pedestrian_crossing",
+    "actor_id": "85367",
+    "other_id": null,
+    "t_start": 70,
+    "t_end": 96,
+    "near_edge": true,
+    "v_ped": 1.007060689960721,
+    "displacement": 2.4137382962024354
+   },
+   "logical": {
+    "ego_id": null,
+    "ego_synthetic": true,
+    "f0": 58,
+    "f1": 96,
+    "duration": 3.8,
+    "gap0": 35.0,
+    "lat0": -1.8760930446746147,
+    "ego_v0": 8.0,
+    "actor_v0": 1.2583409014557978,
+    "t_event": 1.2,
+    "event_dur": 2.7,
+    "curved": false,
+    "ped_v": 1.007060689960721,
+    "ped_dir": 1.0
+   },
+   "sim_windows_esmini_3_11": {
+    "xml_valid": true,
+    "sim_ok": true,
+    "rmse_lon": 0.02313450082031461,
+    "rmse_lat": 1.199432771921367
+   },
+   "sim_esmini_3_11_generator_2_2": {
+    "note": "R41 + R42: người đi bộ đi từ t = 0 theo đường đi log (generator 2.2.0); đo bằng esmini 3.11.0 Linux trong image api, 2026-11-28",
+    "xml_valid": true,
+    "sim_ok": true,
+    "rmse_lon": 0.0167,
+    "rmse_lat": 0.2194
+   }
+  }
+ ]
+}

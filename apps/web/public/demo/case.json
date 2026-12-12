@@ -1,0 +1,70 @@
+{
+ "code": "SCN-89C1-005",
+ "event_type": "cut_in",
+ "scene_id": "0044b5c0-f492-43b3-ae9c-daa8ff1c9584",
+ "dataset": "Argoverse 2 Motion Forecasting, tập val",
+ "licence": "CC BY-NC-SA 4.0",
+ "detector_version": "4.0.0",
+ "start_time": 5.3,
+ "end_time": 8.3,
+ "clip_start": 3.3,
+ "xml_status": "valid",
+ "sim_status": "passed",
+ "rmse_longitudinal": 0.0626,
+ "rmse_lateral": 0.088,
+ "conflict_level": "khong",
+ "min_ttc": null,
+ "ego_is_proxy": false,
+ "ego_track_id": "AV",
+ "physics_status": "passed",
+ "parameters": [
+  {
+   "key": "start_time",
+   "label": "Thời điểm bắt đầu đổi làn",
+   "unit": "s",
+   "observed": 1.7,
+   "range_min": 1.36,
+   "range_max": 2.04
+  },
+  {
+   "key": "lane_change_duration",
+   "label": "Thời gian đổi làn",
+   "unit": "s",
+   "observed": 3.5,
+   "range_min": 2.8,
+   "range_max": 4.2
+  },
+  {
+   "key": "initial_gap",
+   "label": "Khoảng cách dọc ban đầu",
+   "unit": "m",
+   "observed": 12.459,
+   "range_min": 9.967,
+   "range_max": 14.951
+  },
+  {
+   "key": "ego_speed",
+   "label": "Tốc độ ego",
+   "unit": "m/s",
+   "observed": 6.787,
+   "range_min": 5.43,
+   "range_max": 8.144
+  },
+  {
+   "key": "actor_speed",
+   "label": "Tốc độ xe chen",
+   "unit": "m/s",
+   "observed": 9.571,
+   "range_min": 7.657,
+   "range_max": 11.485
+  },
+  {
+   "key": "min_distance",
+   "label": "Khoảng cách nhỏ nhất",
+   "unit": "m",
+   "observed": 12.78,
+   "range_min": 10.224,
+   "range_max": 15.336
+  }
+ ]
+}

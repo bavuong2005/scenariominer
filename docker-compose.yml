@@ -1,0 +1,142 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - scenariominer-artifacts:/var/lib/scenariominer/artifacts
+      # Dataset AV2 split val, chỉ đọc (mỗi scenario một thư mục con). Đặt AV2_VAL_HOST_DIR trong .env;
+      # mặc định là 1 scene val mẫu trong fixtures test để clone mới vẫn chạy được.
+      - ${AV2_VAL_HOST_DIR:-./apps/api/tests/fixtures/av2/val}:/var/lib/scenariominer/datasets/av2/val:ro
+      # Model ML của detector (R1a): event_filter/. Không có => Run chạy detector luật.
+      - ${CANDIDATE_MODEL_HOST_DIR:-./models}:/var/lib/scenariominer/models:ro
+    environment:
+      DATABASE_URL: postgresql+psycopg://scenariominer:scenariominer@db:5432/scenariominer
+      REDIS_URL: redis://redis:6379/0
+      SCENARIOMINER_STORAGE_ROOT: /var/lib/scenariominer/artifacts
+      INTERNAL_DATA_ROOT: /var/lib/scenariominer/datasets/internal
+      AV2_DATA_ROOT: /var/lib/scenariominer/datasets/av2
+      # Mặc định mock để chạy được ngay khi clone; đặt MOCK_PIPELINE=false để dùng RealPipeline.
+      MOCK_PIPELINE: ${MOCK_PIPELINE:-true}
+      CANDIDATE_MODEL_PATH: /var/lib/scenariominer/models/event_filter
+      CARLA_REVIEW_ENABLED: ${CARLA_REVIEW_ENABLED:-false}
+      AUTH_ADMIN_PASSWORD: ${AUTH_ADMIN_PASSWORD:?Set AUTH_ADMIN_PASSWORD in .env}
+      AUTH_ENGINEER_PASSWORD: ${AUTH_ENGINEER_PASSWORD:?Set AUTH_ENGINEER_PASSWORD in .env}
+      AUTH_REVIEWER_PASSWORD: ${AUTH_REVIEWER_PASSWORD:?Set AUTH_REVIEWER_PASSWORD in .env}
+      AUTH_COOKIE_SECURE: ${AUTH_COOKIE_SECURE:-true}
+      AUTH_SESSION_HOURS: ${AUTH_SESSION_HOURS:-12}
+      DEMO_AUTH: ${DEMO_AUTH:-false}
+      # Trợ lý tham số (R47): Claude API. Thiếu key thì endpoint trả LLM_UNAVAILABLE, phần còn lại vẫn chạy.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      PARAM_LLM_MODEL: ${PARAM_LLM_MODEL:-claude-opus-5-5}
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  worker:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    command: ["celery", "-A", "scenariominer.worker:celery_app", "worker", "--loglevel=INFO", "--concurrency=1"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://scenariominer:scenariominer@db:5432/scenariominer
+      REDIS_URL: redis://redis:6379/0
+      SCENARIOMINER_STORAGE_ROOT: /var/lib/scenariominer/artifacts
+      INTERNAL_DATA_ROOT: /var/lib/scenariominer/datasets/internal
+      AV2_DATA_ROOT: /var/lib/scenariominer/datasets/av2
+      MOCK_PIPELINE: ${MOCK_PIPELINE:-true}
+      CANDIDATE_MODEL_PATH: /var/lib/scenariominer/models/event_filter
+    volumes:
+      - scenariominer-artifacts:/var/lib/scenariominer/artifacts
+      - ${AV2_VAL_HOST_DIR:-./apps/api/tests/fixtures/av2/val}:/var/lib/scenariominer/datasets/av2/val:ro
+      - ${CANDIDATE_MODEL_HOST_DIR:-./models}:/var/lib/scenariominer/models:ro
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  carla-worker:
+    profiles: ["carla"]
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+      target: carla-review
+    command: ["celery", "-A", "scenariominer.worker:celery_app", "worker", "-Q", "carla-review", "--concurrency=1", "--loglevel=INFO"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://scenariominer:scenariominer@db:5432/scenariominer
+      REDIS_URL: redis://redis:6379/0
+      SCENARIOMINER_STORAGE_ROOT: /var/lib/scenariominer/artifacts
+      CARLA_HOST: ${CARLA_HOST:-host.docker.internal}
+      CARLA_PORT: ${CARLA_PORT:-2000}
+      AV2_DATA_ROOT: /var/lib/scenariominer/datasets/av2
+      CANDIDATE_MODEL_PATH: /var/lib/scenariominer/models/event_filter
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # Docker Linux; Docker Desktop đã có sẵn tên này
+    volumes:
+      - scenariominer-artifacts:/var/lib/scenariominer/artifacts
+      - ${AV2_VAL_HOST_DIR:-./apps/api/tests/fixtures/av2/val}:/var/lib/scenariominer/datasets/av2/val:ro
+      - ${CANDIDATE_MODEL_HOST_DIR:-./models}:/var/lib/scenariominer/models:ro
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: scenariominer
+      POSTGRES_USER: scenariominer
+      POSTGRES_PASSWORD: scenariominer
+    volumes:
+      - scenariominer-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U scenariominer -d scenariominer"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - scenariominer-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: /api/v1
+    ports:
+      - "3000:3000"
+    environment:
+      API_PROXY_TARGET: http://api:8000
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  scenariominer-artifacts:
+  scenariominer-postgres:
+  scenariominer-redis:

@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-05T06:14:16.896645+00:00",
+  "git_commit": "64bbcfc",
+  "detector_version": "3.0.0",
+  "physics_limits_version": "1.1.0-trial",
+  "seed": 42,
+  "carla_version": "0.9.16",
+  "map": "Town05_Opt",
+  "target_per_type": 10,
+  "preflight_stats": {
+    "cut_in": {
+      "tried": 10,
+      "passed_preflight": 10,
+      "rendered_with_telemetry": 10,
+      "preflight_rejection_reasons": {},
+      "render_errors": {}
+    },
+    "hard_braking": {
+      "tried": 10,
+      "passed_preflight": 10,
+      "rendered_with_telemetry": 10,
+      "preflight_rejection_reasons": {},
+      "render_errors": {}
+    },
+    "pedestrian_crossing": {
+      "tried": 13,
+      "passed_preflight": 10,
+      "rendered_with_telemetry": 10,
+      "preflight_rejection_reasons": {
+        "TOWN05_PREFLIGHT_TIMEOUT": 3
+      },
+      "render_errors": {}
+    }
+  },
+  "total_scenarios": 30,
+  "scenarios": [
+    {
+      "scenario_id": "bench_cut_in_0108",
+      "scene_id": "a77e40c3-bb44-4026-ac7c-222b894bffcd",
+      "event_type": "cut_in",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 5.65,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_cut_in_0056",
+      "scene_id": "5633bc97-4dd8-4061-a8a4-a363ba38158c",
+      "event_type": "cut_in",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 4.65,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_cut_in_0034",
+      "scene_id": "2ff4d4f4-db09-4a40-84c3-4be10c683846",
+      "event_type": "cut_in",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 6.25,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_cut_in_0049",
+      "scene_id": "49c5a3c0-097b-4892-af24-93ebf98543b1",
+      "event_type": "cut_in",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 7.05,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_cut_in_0054",
+      "scene_id": "53b3a8c2-9c92-4f60-a30e-070d51d30561",
+      "event_type": "cut_in",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 5.05,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_cut_in_0090",
+      "scene_id": "7a231610-740b-48c8-9918-48d50df6d410",
+      "event_type": "cut_in",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 6.55,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_cut_in_0025",
+      "scene_id": "29642d11-551c-4779-9362-d4f3197d700a",
+      "event_type": "cut_in",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 7.05,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_cut_in_0141",
+      "scene_id": "dd10f7aa-4512-423d-8b0a-a7a027f01e6a",
+      "event_type": "cut_in",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 7.05,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_cut_in_0122",
+      "scene_id": "b9b1a54a-cb1e-432c-9ae9-ed44702a0c4b",
+      "event_type": "cut_in",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 7.05,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_cut_in_0003",
+      "scene_id": "0739e582-0f8b-41b9-9117-69c74e2a1321",
+      "event_type": "cut_in",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 7.05,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_hard_braking_0143",
+      "scene_id": "e0b05310-6907-4e24-8883-450483b4702e",
+      "event_type": "hard_braking",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 5.35,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_hard_braking_0055",
+      "scene_id": "541e3177-b41f-4ec1-be4e-a11c1eee8dab",
+      "event_type": "hard_braking",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 4.05,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_hard_braking_0026",
+      "scene_id": "2d569f43-7b11-4e17-9c4a-d4f2d3256dd7",
+      "event_type": "hard_braking",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 4.85,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_hard_braking_0121",
+      "scene_id": "b9274f8b-41f1-407a-9f3c-decb44bea371",
+      "event_type": "hard_braking",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 4.45,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_hard_braking_0091",
+      "scene_id": "7a231610-740b-48c8-9918-48d50df6d410",
+      "event_type": "hard_braking",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 5.15,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_hard_braking_0109",
+      "scene_id": "abac5ee4-1091-4d46-a55f-1940c182c81c",
+      "event_type": "hard_braking",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 4.95,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_hard_braking_0123",
+      "scene_id": "c209f491-8861-45e0-a64b-e026035136ef",
+      "event_type": "hard_braking",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 4.75,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_hard_braking_0136",
+      "scene_id": "dc4050f2-c36f-43e9-bc2d-73b19d098171",
+      "event_type": "hard_braking",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 5.05,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_hard_braking_0064",
+      "scene_id": "5b2ffaed-41a5-4e4d-b4a0-ce5be1259981",
+      "event_type": "hard_braking",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 4.15,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_hard_braking_0110",
+      "scene_id": "af7fc61b-cc5d-4c6b-a88d-25eeabf59f58",
+      "event_type": "hard_braking",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 6.35,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_pedestrian_crossing_0152",
+      "scene_id": "fbf03a40-da52-4154-a2aa-0b348752cc74",
+      "event_type": "pedestrian_crossing",
+      "curved": true,
+      "ego_synthetic": true,
+      "duration_s": 4.95,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_pedestrian_crossing_0099",
+      "scene_id": "94962af5-3dd6-4c47-992c-d005abba0c6e",
+      "event_type": "pedestrian_crossing",
+      "curved": true,
+      "ego_synthetic": true,
+      "duration_s": 10.95,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_pedestrian_crossing_0153",
+      "scene_id": "fbf03a40-da52-4154-a2aa-0b348752cc74",
+      "event_type": "pedestrian_crossing",
+      "curved": true,
+      "ego_synthetic": true,
+      "duration_s": 4.35,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_pedestrian_crossing_0061",
+      "scene_id": "58ff9463-3edd-400a-a4eb-fc3576d03d50",
+      "event_type": "pedestrian_crossing",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 4.05,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_pedestrian_crossing_0118",
+      "scene_id": "b31bf5b6-320b-4588-93b7-fe5a67ce773b",
+      "event_type": "pedestrian_crossing",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 4.65,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_pedestrian_crossing_0089",
+      "scene_id": "7a1a7b11-5a35-402d-9897-a4b5de8706ce",
+      "event_type": "pedestrian_crossing",
+      "curved": false,
+      "ego_synthetic": false,
+      "duration_s": 6.85,
+      "split": "calibration"
+    },
+    {
+      "scenario_id": "bench_pedestrian_crossing_0117",
+      "scene_id": "b31bf5b6-320b-4588-93b7-fe5a67ce773b",
+      "event_type": "pedestrian_crossing",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 6.25,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_pedestrian_crossing_0057",
+      "scene_id": "578b9e42-009d-4485-b127-868d33a033fc",
+      "event_type": "pedestrian_crossing",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 1.75,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_pedestrian_crossing_0076",
+      "scene_id": "71d7506d-2b60-449b-8247-beef191a3d89",
+      "event_type": "pedestrian_crossing",
+      "curved": false,
+      "ego_synthetic": true,
+      "duration_s": 6.85,
+      "split": "holdout"
+    },
+    {
+      "scenario_id": "bench_pedestrian_crossing_0114",
+      "scene_id": "b31bf5b6-320b-4588-93b7-fe5a67ce773b",
+      "event_type": "pedestrian_crossing",
+      "curved": true,
+      "ego_synthetic": true,
+      "duration_s": 6.95,
+      "split": "holdout"
+    }
+  ]
+}

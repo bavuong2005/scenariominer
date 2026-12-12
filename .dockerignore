@@ -1,0 +1,22 @@
+.git
+.gitignore
+.env
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+apps/web/node_modules/
+apps/web/.next/
+docs/
+presentation/
+eval/
+*.md
+!requirements.txt
+.dockerignore
+Dockerfile
+docker-compose.yml
+# Dữ liệu AV2 (vài GB) được mount lúc chạy, không đưa vào build context/image
+Data/
+data/
+tools/esmini/

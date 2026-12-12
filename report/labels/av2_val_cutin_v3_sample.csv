@@ -1,0 +1,201 @@
+event_id,scene_id,event_type,track_ids,start_time,end_time,near_edge,detector_version,human_label,label_note
+V3C000,0044b5c0-f492-43b3-ae9c-daa8ff1c9584,cut_in,AV;152334,2.0,5.0,False,3.0.0,FP,Xe xanh tự đổi làn sang làn của xe đỏ trong khi xe đỏ đi thẳng giữ làn.
+V3C001,0044b5c0-f492-43b3-ae9c-daa8ff1c9584,cut_in,152334;152834,3.7,6.7,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~12.1 m) và tiếp tục chạy cùng làn.
+V3C002,0044b5c0-f492-43b3-ae9c-daa8ff1c9584,cut_in,154441;AV,5.3,8.3,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~18.6 m ở 11 m/s) và tiếp tục đi cùng làn.
+V3C003,02491617-bad6-4ad0-aead-e8cabc6bb48c,cut_in,20982;AV,1.6,4.6,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~16.4 m ở 9 m/s) và giữ làn phía trước đến khi dừng.
+V3C004,034dc4cc-785d-4a0a-aba3-db9d2ed6f80d,cut_in,136609;136620,3.1,6.1,False,3.0.0,FP,Xe đỏ rẽ trái cắt ngang qua giao lộ sang đường vuông góc và không ở lại phía trước xe xanh.
+V3C005,039c3bd7-baf7-429e-adcb-3f0124360e9a,cut_in,106204;106118,3.5,6.5,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào làn xe xanh phía trước (~17.3 m ở 12.8 m/s) và đi tiếp cùng làn.
+V3C006,0739e582-0f8b-41b9-9117-69c74e2a1321,cut_in,77678;76955,2.2,5.2,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~20.1 m ở 12 m/s) và đi trước cùng hướng hơn 2 giây.
+V3C007,07671046-47b1-4ec2-b365-b36982e879a4,cut_in,16476;16550,6.2,9.2,False,3.0.0,?,"[U] Hai xe rẽ trái song song; làn rẽ trong giao lộ chồng nhau nên bản đồ không quyết được, hình cũng không rõ."
+V3C008,07ea3953-d689-4bf0-9a33-50c0542a787d,cut_in,69871;69869,1.6,4.6,False,3.0.0,FP,Xe xanh tự chuyển sang làn bên trái vào sau xe đỏ trong khi xe đỏ đi thẳng giữ làn.
+V3C009,0814582a-17d9-4106-8ffb-c03843d0b3f1,cut_in,83141;81841,6.6,9.6,True,3.0.0,FP,Xe xanh tự chuyển làn sang phải vào sau xe đỏ trong khi xe đỏ đi thẳng giữ làn.
+V3C010,0f0309b8-4449-4b67-bd0c-55fcf2468f8f,cut_in,1319;1176,1.6,4.6,False,3.0.0,FP,Xe xanh tự chuyển sang làn bên trái vào sau xe đỏ trong khi xe đỏ đi thẳng giữ làn.
+V3C011,0f120b90-e69c-4d2e-8008-af2865038d48,cut_in,83762;AV,0.4,3.4,True,3.0.0,FP,Xe đỏ nhập làn ở khoảng cách quá xa (~24.3 m lúc giữa cửa sổ và ~29 m lúc vào làn ở ~10 m/s) và bỏ xa xe xanh.
+V3C012,0f1957eb-6acf-4cae-b615-a016d18c9820,cut_in,AV;1010,7.2,10.2,True,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~20.8 m ở 10.8 m/s) và tiếp tục chạy cùng làn hơn 1 giây.
+V3C013,11a4d04d-0af3-4506-af3d-b92209056f1e,cut_in,65987;AV,3.7,6.7,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~17.4 m ở 12.2 m/s) và đi tiếp phía trước cùng làn.
+V3C014,13a8f66c-31dd-4edb-8d33-6529852e0330,cut_in,2449;AV,0.2,3.2,True,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~22.6 m ở ~10.3 m/s) và tiếp tục đi trước cùng làn.
+V3C015,175b3bee-3c01-4ced-8df8-973735bdecd2,cut_in,48331;49164,8.3,10.9,True,3.0.0,FP,"[R] Nắn thẳng làn: xe đỏ giữ làn, xe xanh lệch về phía làn xe đỏ."
+V3C016,1784eeda-2feb-4d6d-a984-25fc7d12aa29,cut_in,AV;51629,8.4,10.9,True,3.0.0,FP,Xe xanh tự chuyển hướng sang làn bên phải vào sau xe đỏ trong khi xe đỏ đi thẳng giữ làn.
+V3C017,18948b3a-c740-495d-82bf-4ee3c3ad2a9f,cut_in,AV;22571,8.1,10.9,True,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~14.2 m ở 9.6 m/s) và tiếp tục chạy phía trước cùng làn.
+V3C018,192c52cd-bd07-4fb3-9daa-6cbf73788138,cut_in,110128;AV,0.7,3.7,True,3.0.0,FP,"[S] Nắn theo làn thì xe đỏ giữ giữa làn của nó, chính AV (xe xanh) chuyển làn sang trái vào sau xe đỏ."
+V3C019,1b00d6a6-94f1-4562-b4e1-7f1e51e0353d,cut_in,47140;47016,8.1,10.9,True,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~18.7 m ở 11.8 m/s) và tiếp tục chạy phía trước cùng làn.
+V3C020,1ed1441b-2751-412e-a81a-9d28911ccdf0,cut_in,53671;53744,3.4,6.4,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~21.2 m ở ~9.8 m/s) và tiếp tục chạy cùng làn.
+V3C021,203127f8-bf73-48e2-a9bf-bb417b1e988d,cut_in,9031;8796,8.4,10.9,True,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~23.8 m ở 16.3 m/s) và tiếp tục đi cùng làn.
+V3C022,20c0ac3c-f53e-4ab2-bcc2-efac18046354,cut_in,107432;AV,5.9,8.9,False,3.0.0,FP,Xe đỏ đi thẳng giữ làn bên trái suốt đoạn đường còn xe xanh tự chuyển sang làn bên trái vào sau xe đỏ.
+V3C023,20c0ac3c-f53e-4ab2-bcc2-efac18046354,cut_in,107602;107501,7.1,10.1,True,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~23.5 m ở ~11.1 m/s) và tiếp tục chạy cùng làn.
+V3C024,20c0ac3c-f53e-4ab2-bcc2-efac18046354,cut_in,AV;107602,8.1,10.9,True,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào ngay trước xe xanh (~8.9 m ở ~13.3 m/s) và tiếp tục đi cùng làn.
+V3C025,22de37dc-b6b8-40c6-8f5b-e45a66e046f4,cut_in,13720;13793,0.0,2.9,True,3.0.0,FP,Xe đỏ đi thẳng rồi dừng trong làn của mình còn xe xanh tự đánh lái chuyển sang làn bên trái.
+V3C026,2581d1e3-77be-4f8c-a132-24bae8428ffe,cut_in,125211;124120,0.1,3.1,True,3.0.0,FP,"[R] Nắn thẳng làn: xe đỏ giữ làn, xe xanh đổi sang làn xe đỏ."
+V3C027,2581d1e3-77be-4f8c-a132-24bae8428ffe,cut_in,124120;AV,1.7,4.7,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~13.3 m ở ~10.5 m/s) và chạy phía trước cùng làn hơn 3 giây.
+V3C028,265ec115-5dd5-49b4-b7ad-f272a2786041,cut_in,AV;35377,4.9,7.9,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~27.7 m ở ~13.8 m/s tức ~2.0 s) và tiếp tục chạy cùng làn.
+V3C029,28dd51fc-0333-456a-9ab7-cdd65622ff0b,cut_in,40951;41544,1.4,4.4,True,3.0.0,FP,Xe đỏ đi thẳng trong làn bên trái còn xe xanh tự chuyển sang làn bên trái vào sau xe đỏ.
+V3C030,29642d11-551c-4779-9362-d4f3197d700a,cut_in,7007;8747,5.8,8.8,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~23.9 m ở 13.7 m/s) và tiếp tục chạy cùng làn.
+V3C031,2c296845-c228-4f2e-867f-3dfa912ab69d,cut_in,AV;127427,4.4,7.4,False,3.0.0,FP,Xe đỏ chạy thẳng song song mép làn phải suốt đoạn đường trong khi xe xanh dịch dần sang phải vào sau xe đỏ.
+V3C032,2d232232-ae86-480f-ad7a-2b1df36de757,cut_in,105831;AV,0.0,2.7,True,3.0.0,FP,"[R] Nắn thẳng làn: xe đỏ giữ làn, xe xanh đổi sang làn xe đỏ."
+V3C033,2d232232-ae86-480f-ad7a-2b1df36de757,cut_in,AV;105869,1.3,4.3,True,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~14.3 m ở ~10.4 m/s) và tiếp tục chạy cùng làn hơn 3 giây.
+V3C034,2ddc67cb-7c91-4ddc-a334-68669d0a8fed,cut_in,23778;23632,0.5,3.5,True,3.0.0,FP,"[R] Nắn thẳng làn: xe đỏ giữ làn, xe xanh đổi sang làn xe đỏ."
+V3C035,2debe618-e1f3-415e-ac45-184eb2a09f74,cut_in,32563;AV,0.1,3.1,True,3.0.0,FP,"[R] Nắn thẳng làn: xe đỏ giữ làn, xe xanh đổi sang làn xe đỏ."
+V3C036,2eb20118-b877-40cd-882d-365e0d29cdd8,cut_in,71870;71693,4.8,7.8,False,3.0.0,FP,"[R] Nắn thẳng làn: xe đỏ giữ làn, xe xanh đổi sang làn xe đỏ."
+V3C037,2eb20118-b877-40cd-882d-365e0d29cdd8,cut_in,71693;AV,6.1,9.1,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~15.9 m ở 13.0 m/s) và đi trước cùng làn gần 3 giây.
+V3C038,2eb20118-b877-40cd-882d-365e0d29cdd8,cut_in,71693;71828,6.4,9.4,False,3.0.0,TP,"[S] Xe đỏ từ làn phải chuyển qua vạch vào trước xe xanh (khoảng hở khoảng 2 s, không quá xa) và xe xanh sau đó giảm tốc theo."
+V3C039,2ff4d4f4-db09-4a40-84c3-4be10c683846,cut_in,18353;18521,6.7,9.7,True,3.0.0,FP,Xe đỏ đi thẳng giữ làn bên trái dọc theo vạch làn còn xe xanh hơi lệch sang trái về phía sau xe đỏ.
+V3C040,2ff4d4f4-db09-4a40-84c3-4be10c683846,cut_in,18147;17831,7.0,10.0,True,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~11.6 m ở ~6.6 m/s) và tiếp tục chạy cùng làn.
+V3C041,30f60d6a-cd01-4272-9703-bfd011970f0a,cut_in,51992;51830,0.6,3.6,True,3.0.0,FP,Xe đỏ đi thẳng giữ làn rồi dừng chờ đèn đỏ còn xe xanh tự chuyển sang làn bên trái dừng sau xe đỏ.
+V3C042,310a14a1-b10f-47bf-aa79-582a36d1feca,cut_in,17055;16826,4.3,7.3,False,3.0.0,FP,Hai xe chạy song song lệch nhau khoảng 1.2–1.5 m suốt cửa sổ và xe đỏ không nhập vào trước đường đi của xe xanh.
+V3C043,311c8adf-c242-4c3d-9da5-e3310c232fd5,cut_in,AV;12126,5.7,8.7,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~25.5 m ở ~13.7 m/s tức ~1.86 s) và chạy tiếp trên đúng quỹ đạo xe xanh.
+V3C044,316706a0-e1a8-469a-9145-75318e391e69,cut_in,152844;152933,5.6,8.6,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~20.3 m ở ~16.5 m/s) và tiếp tục chạy cùng làn.
+V3C045,321f1bf0-9e67-4c50-b7a0-292f7ca69bba,cut_in,129607;129543,4.7,7.7,False,3.0.0,FP,[R] Nắn thẳng làn: xe xanh dịch sang phía làn xe đỏ.
+V3C046,337b66a3-4dfc-4506-8fd6-a54d7a6e813c,cut_in,23927;AV,4.3,7.3,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~17.9 m ở ~8.3 m/s) và tiếp tục chạy phía trước cùng làn.
+V3C047,337fee1e-f25c-492b-8b34-5582afe8a29c,cut_in,AV;136174,4.6,7.6,False,3.0.0,FP,"[R] Hai xe từ hai hướng cùng rẽ vào một đường, xe xanh vào sau."
+V3C048,3bb4cca5-89c4-4b75-9a7f-f7d87d024a24,cut_in,69438;69573,0.5,3.5,True,3.0.0,FP,Xe đỏ chạy thẳng giữ làn theo độ nghiêng mặt đường còn xe xanh tự chuyển dần sang làn bên phải vào sau xe đỏ.
+V3C049,3d19f979-011d-441f-88fe-492d23ba432b,cut_in,81352;80725,2.4,5.4,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~21.3 m ở ~9.7 m/s) và tiếp tục chạy phía trước cùng làn.
+V3C050,3f4c00b7-b09b-45ff-a787-018e3e29373b,cut_in,AV;12138,2.2,5.2,False,3.0.0,FP,Xe đỏ đi thẳng giữ làn bên trái suốt đoạn đường còn xe xanh tự chuyển sang làn bên trái vào sau xe đỏ.
+V3C051,3f4c00b7-b09b-45ff-a787-018e3e29373b,cut_in,12138;11728,3.4,6.4,False,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển qua vạch vào trước xe xanh (khoảng hở dưới 3 s) và ở lại phía trước nhiều giây.
+V3C052,3f714c31-85f2-47d0-abe7-2721dbc61265,cut_in,23257;23022,6.7,9.7,True,3.0.0,TP,"[U] Theo bản đồ, xe đỏ từ làn phải sang làn xe xanh lúc 8,5 s và ở lại 2,4 s tới hết log; ít chắc vì hai tâm xe còn lệch khoảng 1,2 m."
+V3C053,41a6dda3-39e2-4e27-9f6b-fe358042fbc4,cut_in,AV;15772,8.5,10.9,True,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào làn xe xanh phía trước (~15.6 m ở ~10.3 m/s) và tiếp tục đi cùng làn.
+V3C054,41ba1465-7bb1-43ea-bb1f-49e5b82965e8,cut_in,9171;9001,5.7,8.7,False,3.0.0,FP,Xe đỏ đi thẳng giữ làn bên phải còn xe xanh tự chuyển sang làn bên phải vào sau xe đỏ.
+V3C055,41e2638b-d289-42b6-9bd6-a9d06e568316,cut_in,175268;175147,4.1,7.1,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~17.6 m ở ~10.4 m/s) và tiếp tục chạy cùng làn hơn 3 giây.
+V3C056,41e64cdd-4065-4a24-b231-4f6f3487eece,cut_in,AV;2226,6.9,9.9,True,3.0.0,FP,Xe đỏ chạy giữ làn bên phải theo độ dốc bản đồ còn xe xanh tự dịch sang làn bên phải vào sau xe đỏ.
+V3C057,41e64cdd-4065-4a24-b231-4f6f3487eece,cut_in,2206;2226,7.6,10.6,True,3.0.0,FP,Xe đỏ đi thẳng giữ làn bên phải theo vạch làn còn xe xanh tự lệch sang phải vào sau xe đỏ.
+V3C058,43bd2e6a-2967-4ba9-ba1e-ecfaf9314980,cut_in,61936;61975,6.4,9.4,False,3.0.0,FP,Xe đỏ chạy đúng làn nhánh bên trái cong lên trên còn xe xanh tự chuyển từ làn thẳng sang nhánh bên trái vào sau xe đỏ.
+V3C059,44501fda-46de-4a59-89e2-81d576f80864,cut_in,57748;AV,0.0,2.7,True,3.0.0,FP,Xe đỏ chạy thẳng song song theo các vạch làn dốc lên trong khi xe xanh chạy lệch sang phải cắt qua vạch làn về phía sau xe đỏ.
+V3C060,491b8de0-ab56-434a-85c6-d44adc3f8cb9,cut_in,AV;2430,5.3,8.3,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh trên đoạn đường cong (~13.1 m ở ~11.4 m/s) và tiếp tục chạy cùng làn.
+V3C061,49bafdcd-89dd-4359-8f3f-18200ed54a88,cut_in,85110;AV,5.2,8.2,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~12.2 m ở ~7.0 m/s) và đi trước cùng làn gần 5 giây.
+V3C062,49c5a3c0-097b-4892-af24-93ebf98543b1,cut_in,29809;AV,3.6,6.6,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~15.9 m ở ~8.3 m/s) và tiếp tục chạy phía trước cùng làn.
+V3C063,49c5a3c0-097b-4892-af24-93ebf98543b1,cut_in,29873;29700,4.7,7.7,False,3.0.0,FP,Xe đỏ chạy thẳng giữ làn bên phải suốt đoạn đường còn xe xanh tự chuyển sang làn bên phải vào sau xe đỏ.
+V3C064,522c727f-9ff8-4e7a-b26a-42d452c514c3,cut_in,AV;74662,3.6,6.6,False,3.0.0,FP,"[R] Nắn thẳng làn: xe đỏ giữ làn, xe xanh đổi sang làn xe đỏ."
+V3C065,524fbe66-e54d-4812-ace7-0647b61df368,cut_in,30742;30894,4.7,7.7,False,3.0.0,TP,Xe đỏ chạy chậm hơn từ làn bên trái chuyển vào trước xe xanh (~26.8 m ở ~12.8 m/s rút dần xuống dưới 2 s) khiến xe xanh giảm tốc theo.
+V3C066,534e016f-ee4f-4ae0-9854-58498d393423,cut_in,25529;26074,6.1,9.1,False,3.0.0,FP,"[R] Trên đường cong, xe đỏ theo làn còn xe xanh trôi sang làn xe đỏ; khớp V3C067, nơi cùng xe này là xe đỏ."
+V3C067,534e016f-ee4f-4ae0-9854-58498d393423,cut_in,26074;26212,7.7,10.7,True,3.0.0,TP,"[U] Xe đỏ sang làn xe xanh lúc 8,5 s, ở lại 2,4 s và về giữa làn; xe xanh giữ làn và phanh; khớp V3C066."
+V3C068,53b3a8c2-9c92-4f60-a30e-070d51d30561,cut_in,20397;21098,7.9,10.9,True,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~14.5 m ở ~12.5 m/s) và tiếp tục chạy cùng hướng phía trước.
+V3C069,53b6e751-3d90-43ac-9dfa-097905b60b1b,cut_in,196023;195706,6.5,9.5,True,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~23.0 m ở ~15.1 m/s) và chạy tiếp trên đúng quỹ đạo xe xanh.
+V3C070,53b6e751-3d90-43ac-9dfa-097905b60b1b,cut_in,195706;196153,6.7,9.7,True,3.0.0,FP,Xe đỏ chạy thẳng giữ làn bên phải suốt cửa sổ còn xe xanh tự dịch sang làn bên phải vào sau xe đỏ.
+V3C071,53b6e751-3d90-43ac-9dfa-097905b60b1b,cut_in,195260;196153,8.1,10.9,True,3.0.0,FP,Xe đỏ đi thẳng giữ làn bên phải theo đúng vạch làn còn xe xanh tự chuyển sang làn bên phải vào sau xe đỏ.
+V3C072,53d7616a-d6a4-4567-8a29-9a10ded8ee2f,cut_in,AV;38181,0.4,3.4,True,3.0.0,TP,Xe đỏ từ làn bên trái cắt sang phải vào đường rẽ ngay trước xe xanh (~12.4 m ở ~8 m/s) và đi trước cùng làn thoát hơn 4 giây.
+V3C073,542c18fe-575e-4857-be19-4b3c6d753f65,cut_in,AV;13204,3.1,6.1,False,3.0.0,FP,"[R] Rẽ vào từ đường ngang hoặc đường nhánh (hướng lệch khoảng 86°), không phải chen làn."
+V3C074,54fb7e2e-19a2-4716-8a59-d8c2a7c2315f,cut_in,21815;AV,7.9,10.9,True,3.0.0,FP,Xe đỏ đi thẳng trong làn bên trái dọc theo độ dốc vạch làn đến hết log và chưa từng nhập vào làn xe xanh.
+V3C075,55e4ae7f-1c58-44fe-8e9f-c905a1e36e72,cut_in,136884;AV,5.9,8.9,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~14.2 m ở ~9.9 m/s) và đi trước cùng làn gần 4 giây.
+V3C076,5633bc97-4dd8-4061-a8a4-a363ba38158c,cut_in,147561;148315,8.3,10.9,True,3.0.0,TP,"[U] Xe đỏ sang làn xe xanh lúc 9,0 s và ở lại 1,9 s tới hết log; xe xanh phanh 13,6 xuống 7,4 m/s."
+V3C077,59261a12-e52e-4885-b07c-c0c8e69d4fde,cut_in,176730;177763,1.2,4.2,True,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~17.1 m ở ~9.2 m/s) và tiếp tục chạy cùng làn hơn 4 giây.
+V3C078,59261a12-e52e-4885-b07c-c0c8e69d4fde,cut_in,177763;177967,4.2,7.2,False,3.0.0,FP,Xe đỏ chạy thẳng giữ làn theo hướng làn đường dốc lên còn xe xanh tự chuyển sang làn bên phải vào sau xe đỏ.
+V3C079,5b2d3fad-3c80-48ce-8a84-06c5a3120a4d,cut_in,AV;27352,6.5,9.5,True,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~22.2 m ở ~11.0 m/s tức ~2.0 s) và tiếp tục chạy cùng làn hơn 3 giây.
+V3C080,5e7550d5-ff30-4fec-8826-d4fccad3a6e5,cut_in,109652;109780,8.2,10.9,True,3.0.0,FP,Hai xe chạy song song trên hai làn kề nhau suốt cửa sổ và xe đỏ không nhập vào làn xe xanh.
+V3C081,5edfb52c-a31e-4f62-8915-46c1f20cbf87,cut_in,AV;78467,0.0,2.9,True,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~14.9 m ở ~11.1 m/s) và tiếp tục chạy phía trước cùng làn.
+V3C082,5edfb52c-a31e-4f62-8915-46c1f20cbf87,cut_in,AV;78471,4.8,7.8,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~21.4 m ở ~9.4–10 m/s rồi rút xuống dưới 2 s khi xe đỏ giảm tốc).
+V3C083,601cbcb4-3bd6-4a1c-832b-b27a249758b3,cut_in,206648;206668,2.6,5.6,False,3.0.0,FP,Xe đỏ đi thẳng giữ làn bên phải dọc theo vạch làn còn xe xanh tự chuyển sang làn bên phải vào sau xe đỏ.
+V3C084,61548774-e57c-4393-a6ae-0538ec2f41f9,cut_in,246508;246348,2.1,5.1,False,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển qua vạch vào trước xe xanh (khoảng hở khoảng 2 s) và ở lại phía trước nhiều giây.
+V3C085,62be0fbc-37b5-4d8f-816b-2807f29ee38e,cut_in,80609;81641,7.3,10.3,True,3.0.0,FP,Hai xe chạy song song trên hai làn kề nhau và xe đỏ đi thẳng giữ làn phải không nhập làn xe xanh đồng thời khoảng cách 37.4 m cũng quá xa.
+V3C086,62be0fbc-37b5-4d8f-816b-2807f29ee38e,cut_in,80965;80609,8.5,10.9,True,3.0.0,FP,Hai xe chạy song song trên hai làn kề nhau suốt đoạn đường với xe đỏ giữ làn bên trái và khoảng cách 44.0 m cũng quá xa.
+V3C087,637af0f8-3251-4f95-afbb-c72763cba27a,cut_in,AV;60073,4.2,7.2,False,3.0.0,FP,Hai xe đi song song trên hai làn kề nhau cùng giảm tốc dừng trước giao lộ và không có xe nào nhập vào làn xe kia.
+V3C088,656d5695-69ac-4a89-9567-71e84e5dab13,cut_in,90366;90904,6.7,9.7,True,3.0.0,FP,Xe đỏ chạy gần như song song ở làn bên phải chỉ chạm nhẹ mép vạch làn vào cuối log ở khoảng cách quá xa (~28–31 m và >2.2 s) rồi bỏ xa xe xanh.
+V3C089,65f72eff-7e9c-450f-812c-33a0139fe7f8,cut_in,125832;AV,3.3,6.3,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~16.2 m ở ~8.7 m/s) và tiếp tục chạy cùng làn hơn 5 giây.
+V3C090,67d09eef-a75f-4017-ab46-343d338d2c7f,cut_in,33576;33368,3.5,6.5,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~22.3 m ở ~10.0 m/s rồi giảm tốc xuống ~8.9 m/s) và giữ làn phía trước.
+V3C091,69a3e463-8bf1-472f-afac-2291f362ec51,cut_in,222875;222859,3.2,6.2,False,3.0.0,FP,Xe đỏ chạy thẳng giữ làn bên trái theo đúng độ dốc vạch làn còn xe xanh tự chuyển sang làn bên trái vào sau xe đỏ.
+V3C092,6a115008-a464-4c1c-aa55-72ffa71b4177,cut_in,AV;194226,6.1,9.1,False,3.0.0,TP,Xe đỏ chạy chậm từ làn bên trái chuyển vào trước xe xanh (~18.0 m ở ~12.0 m/s) khiến xe xanh phải phanh giảm tốc mạnh.
+V3C093,6a6f93be-3571-4d76-9387-4502eceeb0ba,cut_in,173338;173454,0.0,2.8,True,3.0.0,FP,Xe đỏ đã ở trong cùng làn phía trước xe xanh từ đầu và khoảng cách 15.1 m ở ~5.6 m/s (~2.7 s) cũng quá xa.
+V3C094,6a7adfb6-afb2-40a7-bf20-d58912dd2a16,cut_in,AV;36383,7.0,10.0,True,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~14.2 m ở ~9.4 m/s) và tiếp tục chạy cùng làn gần 3 giây.
+V3C095,6bc1bea9-e007-47a3-8fc6-e7de8b38e0e0,cut_in,86130;86143,2.3,5.3,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~14.2 m ở ~12.2 m/s) và chạy tiếp trên đúng quỹ đạo xe xanh.
+V3C096,6c5a989d-2047-4847-863a-b1eeaf6a52ad,cut_in,81707;AV,1.7,4.7,False,3.0.0,FP,Xe đỏ chạy thẳng giữ đúng tâm làn bên phải theo vạch làn suốt đoạn đường còn xe xanh tự chuyển sang làn bên phải vào sau xe đỏ.
+V3C097,7034817b-7070-4aaf-b39f-5d1bdf84804d,cut_in,AV;157754,2.9,5.9,False,3.0.0,FP,Xe đỏ đi thẳng giữ làn bên phải suốt đoạn đường còn xe xanh tự chuyển sang làn bên phải vào sau xe đỏ.
+V3C098,73fbf7c4-ae53-49f5-a074-625ffc315d17,cut_in,61621;AV,0.8,3.8,True,3.0.0,TP,[S] Nắn theo đường cong thì xe đỏ từ làn phải chuyển vào trước AV đang giữ làn (khoảng hở khoảng 2 s) và ở lại phía trước.
+V3C099,749e2698-5c39-4003-ad32-ad8d0a44c450,cut_in,234665;234336,8.3,10.9,True,3.0.0,FP,Hai xe chạy song song trên hai làn kề nhau suốt cửa sổ (xe đỏ vẫn lệch bên trái hơn 2 m) và khoảng cách 26.0 m (~2.36 s) cũng quá xa.
+V3C100,76b7597b-dbdd-426c-849d-3284d3876e9c,cut_in,194267;194307,1.4,4.4,True,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào ngay trước xe xanh (~9.2 m khi xe xanh chạy ~4–4.8 m/s) làm xe xanh giảm tốc và tiếp tục chạy trước cùng làn.
+V3C101,7829725c-0808-4a13-ab76-fda1365a3929,cut_in,141588;141486,1.1,4.1,True,3.0.0,FP,Xe đỏ chạy thẳng giữ làn bên phải theo đúng độ dốc vạch làn còn xe xanh tự chuyển sang làn bên phải vào sau xe đỏ.
+V3C102,793cf082-e49a-485e-8cf6-b03cb57e875b,cut_in,55524;AV,6.8,9.8,True,3.0.0,TP,"[S] Xe đỏ từ làn phải chuyển qua vạch vào trước AV đang đi thẳng (khoảng hở khoảng 2–2,4 s, dưới 3 s) và ở lại phía trước."
+V3C103,7975f141-5edc-4a78-9e7d-d13f77e67776,cut_in,10819;10646,1.7,4.7,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào ngay trước xe xanh (~9.9 m ở ~9.4 m/s) và tiếp tục chạy cùng làn hơn 5 giây.
+V3C104,79a6cfac-f31d-4153-94d9-a7d4c40703ed,cut_in,48485;48501,2.8,5.8,False,3.0.0,FP,"[R] Rẽ vào từ đường ngang hoặc đường nhánh (hướng lệch khoảng 62°), không phải chen làn."
+V3C105,7a231610-740b-48c8-9918-48d50df6d410,cut_in,31295;33337,1.5,4.5,False,3.0.0,FP,Hai xe chạy song song trên hai làn cong kề nhau suốt cửa sổ với xe đỏ giữ làn bên trái rồi về cuối log xe xanh mới lệch dần sang trái sau xe đỏ.
+V3C106,7b9e2964-03c8-4f6b-a150-b3381717b2b8,cut_in,11847;11903,0.0,2.3,True,3.0.0,FP,"[U] Đầu track xe đỏ nhảy ngang khoảng 2,5 m khi chỉ tiến khoảng 1 m ở 3 m/s: nhiễu lúc track mới khởi tạo."
+V3C107,7db26b21-1ffe-40a8-83c4-7949dc3a6fd9,cut_in,39401;38097,3.2,6.2,False,3.0.0,FP,"[S] Nắn theo làn thì xe đỏ giữ giữa làn của nó, chính xe xanh từ làn bên chuyển sang vào sau xe đỏ."
+V3C108,7e5b6fdd-daaf-4a78-9910-6c599d5b2fbf,cut_in,55098;AV,2.6,5.6,False,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~14.8 m ở ~12.5 m/s) và tiếp tục chạy cùng làn hơn 3 giây.
+V3C109,8453c7d1-9973-4dc6-8ffa-ece9380ffca0,cut_in,AV;2272,2.2,5.2,False,3.0.0,TP,"[S] Xe đỏ (AV) từ bên phải đi chéo vào trước xe xanh (khoảng hở khoảng 2 s), xe xanh giảm tốc và đi theo."
+V3C110,850309af-06e8-410c-b524-08609f6075e2,cut_in,20794;20815,8.4,10.9,True,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh (~20.5 m ở ~10.5 m/s tức ~1.95 s) và tiếp tục chạy phía trước cùng làn hơn 1 giây.
+V3C111,89a26fc7-e90a-4b13-be71-754346d88e3f,cut_in,76537;76625,1.9,4.9,False,3.0.0,TP,[R] Xe đỏ đổi làn rõ vào trước xe xanh; khoảng hở cản-cản khoảng 2 s nên lý do 'quá xa' không đúng theo hướng dẫn mới.
+V3C112,8a093c7d-47fa-49b5-b92d-67b53c7eebb0,cut_in,AV;8541,6.8,9.8,True,3.0.0,TP,Xe đỏ từ làn bên trái chuyển vào trước xe xanh (~21.9 m ở ~9.7 m/s) rồi phanh giảm tốc mạnh khiến xe xanh phải phanh theo.
+V3C113,8b00283e-98a6-4288-b733-106e5a7f11cb,cut_in,AV;4635,2.3,5.3,False,3.0.0,FP,Xe đỏ chạy thẳng giữ làn bên phải suốt đoạn đường còn xe xanh tự chuyển sang làn bên phải vào sau xe đỏ.
+V3C114,8c3badc1-c3bb-4858-8712-741389b83f7f,cut_in,100297;100746,5.7,8.7,False,3.0.0,TP,Xe đỏ từ làn bên phải chuyển vào trước xe xanh trên đoạn đường cong (~13.3 m ở ~10.9 m/s) và đi tiếp trên đúng quỹ đạo xe xanh.
+V3C115,8d2d6fe4-2445-49ff-b349-4bff7afd575d,cut_in,48382;48073,1.0,4.0,True,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển qua vạch vào trước xe xanh (khoảng hở khoảng 2 s) và ở lại phía trước nhiều giây.
+V3C116,8d3d8312-cc7f-49e5-b8d8-45a850874f1e,cut_in,64511;64481,0.9,3.9,True,3.0.0,TP,Xe đỏ chạy chậm hơn từ làn bên phải chuyển vào trước xe xanh (~25.9 m ở ~14.4 m/s tức ~1.8 s) khiến xe xanh phải giảm tốc theo.
+V3C117,94c75226-6893-4c3d-9ee7-3e8c7f067e71,cut_in,46879;46822,6.5,9.5,True,3.0.0,FP,Tốc độ xe đỏ dao động nhiễu bất thường (13 xuống 6.9 rồi lên 12 m/s trong cửa sổ) và khoảng cách 23.7 m ở ~9.7 m/s (~2.44 s) cũng quá xa.
+V3C118,956c0330-398f-4f27-8244-fcb955d13610,cut_in,121192;AV,0.3,3.3,True,3.0.0,FP,"[R] Nắn thẳng làn: xe đỏ giữ làn, xe xanh đổi sang làn xe đỏ."
+V3C119,95fe49e5-febc-4614-a059-96c53407b001,cut_in,AV;168837,2.7,5.7,False,3.0.0,FP,Trong cửa sổ xe đỏ đi thẳng trong làn phải còn xe xanh tự chuyển sang làn phải vào sau xe đỏ rồi sau đó xe đỏ mới rẽ sang làn trái.
+V3C120,9969ed9f-691c-4d35-901f-1a8e904a206c,cut_in,24124;AV,1.9,4.9,False,3.0.0,FP,"[R] Rẽ vào từ đường ngang hoặc đường nhánh (hướng lệch khoảng 72°), không phải chen làn."
+V3C121,9a1cab3f-4cf1-43c6-8a09-60dab1a183da,cut_in,18547;18680,8.5,10.9,True,3.0.0,TP,"[S] Xe đỏ từ làn phải chuyển trái vào ngay trước xe xanh đang giữ làn và ở lại phía trước đến hết log (khoảng 1,5 s)."
+V3C122,9d3a7658-8b36-444e-ae94-eb292e9211ed,cut_in,7065;AV,8.3,10.9,True,3.0.0,TP,"[S] Xe đỏ từ làn phải dịch dần qua vạch vào làn AV phía trước và ở lại đến hết log, AV đi thẳng giữ làn."
+V3C123,9e7ac8e6-a97f-4440-9c6a-8918e839fff9,cut_in,146362;146984,1.8,4.8,False,3.0.0,FP,"[S] Làn bị nghiêng trong hình: xe đỏ giữ giữa làn của mình, chính xe xanh dịch sang trái qua vạch về phía làn xe đỏ."
+V3C124,a04cd4f2-f2fe-43ef-a3de-dc1d7f4e7541,cut_in,24942;27919,0.0,2.7,True,3.0.0,TP,"[S] Xe đỏ từ làn trái chuyển qua vạch vào trước xe xanh khoảng cách gần, xe xanh phải giảm tốc rồi đi theo sau."
+V3C125,a04cd4f2-f2fe-43ef-a3de-dc1d7f4e7541,cut_in,27395;AV,2.0,5.0,False,3.0.0,FP,"[S] Xe đỏ giữ giữa làn của nó trên đường cong, chính xe xanh chuyển sang phải qua vạch vào sau xe đỏ."
+V3C126,a20dd3ac-ccf2-4b18-bfeb-d8fd49322b79,cut_in,18181;18104,0.4,3.4,True,3.0.0,TP,"[S] Xe đỏ từ làn phải lấn qua vạch vào đường đi phía trước xe xanh khoảng 1,5–2 s (trên 1 s) rồi quay ra bên phải."
+V3C127,a2a1482c-4852-4b41-8871-af8aa29efe8f,cut_in,71693;71852,2.6,5.6,False,3.0.0,FP,"[S] Xe đỏ giữ giữa làn của nó, chính xe xanh tăng tốc và chuyển sang trái vào sau xe đỏ."
+V3C128,a2e0d593-1fa4-4dfd-a751-4bf12d7d2f75,cut_in,187948;188861,5.6,8.6,False,3.0.0,TP,[S] Xe đỏ đang gần đứng yên ở bên phải rồi đi chéo vào ngay trước xe xanh đang chạy chậm và ở lại phía trước.
+V3C129,a361632b-f0fc-41e7-ac6c-3cd5c5c5fc6b,cut_in,25984;26227,6.1,9.1,False,3.0.0,TP,[S] Xe đỏ từ làn trái chuyển phải vào trước xe xanh (khoảng hở gần) và tiếp tục đi trước.
+V3C130,a38f66a0-3e62-46fc-8faf-4838525b85de,cut_in,AV;53636,1.0,4.0,True,3.0.0,FP,"[S] Xe đỏ (AV) đi thẳng giữ làn, chính xe xanh chuyển sang phải vào sau xe đỏ."
+V3C131,a39f12c4-8aa4-4730-8a50-6c8fe2c5900c,cut_in,21483;21397,3.4,6.4,False,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển trái vào trước xe xanh đang giữ làn qua giao lộ và ở lại phía trước.
+V3C132,a77e40c3-bb44-4026-ac7c-222b894bffcd,cut_in,1658;1660,7.2,10.2,True,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển qua vạch vào trước xe xanh ở khoảng cách gần và ở lại đến hết log.
+V3C133,a77e40c3-bb44-4026-ac7c-222b894bffcd,cut_in,1676;1679,7.3,10.3,True,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển qua vạch vào làn phía trước xe xanh đang giữ làn và ở lại phía trước.
+V3C134,a84ee9c2-3515-4cef-b09d-7bdc2dae44e6,cut_in,AV;14769,5.6,8.6,False,3.0.0,FP,"[R] Rẽ vào từ đường ngang hoặc đường nhánh (hướng lệch khoảng 78°), không phải chen làn."
+V3C135,a858013a-fc7d-4a2e-b83d-8956be4bba47,cut_in,179960;180217,3.3,6.3,False,3.0.0,FP,"[R] Hai xe từ hai hướng cùng rẽ vào một đường, xe xanh vào sau."
+V3C136,aba42243-dfac-4f08-952f-bb703881afef,cut_in,17005;17315,7.1,10.1,True,3.0.0,FP,"[S] Xe đỏ giữ giữa làn của nó, chính xe xanh chuyển làn sang trái vào sau xe đỏ ở t=9–10 s."
+V3C137,ae4adca7-ef38-4fb1-b234-8ca35f31b909,cut_in,56542;55731,0.0,2.9,True,3.0.0,FP,"[S] Xe đỏ đi thẳng giữ làn, chính xe xanh chuyển làn sang trái vào sau xe đỏ."
+V3C138,aee747d9-2396-4f29-a31f-4358e0e2801b,cut_in,75675;75655,7.0,10.0,True,3.0.0,TP,[S] Xe đỏ từ làn trái dịch qua vạch vào trước xe xanh đang giữ làn (khoảng hở khoảng 2 s) và ở lại đến hết log.
+V3C139,b1803e2a-eeaa-4020-a138-3eb097ba19fc,cut_in,AV;14999,0.4,3.4,True,3.0.0,FP,"[R] Hai xe từ hai hướng cùng rẽ vào một đường, xe xanh vào sau."
+V3C140,b27d6b73-47f4-4289-92e5-a7a7c8029df0,cut_in,34048;33783,2.1,5.1,False,3.0.0,TP,"[S] Xe đỏ từ làn trái chạy nhanh hơn, chuyển qua vạch vào trước xe xanh đang giữ làn và đi tiếp phía trước."
+V3C141,b3e4020d-bb0d-4ce8-a443-f851ac82dd3a,cut_in,223423;223259,3.3,6.3,False,3.0.0,FP,"[S] Xe đỏ đi thẳng giữ làn, chính xe xanh phanh rồi tự lệch sang trái về phía làn xe đỏ."
+V3C142,b469006d-c4ff-4d16-aca6-55e366f3b449,cut_in,102894;AV,2.0,5.0,False,3.0.0,FP,"[S] Xe đỏ đi giữ giữa làn của nó, chính xe xanh (AV) chuyển làn sang phải vào sau xe đỏ."
+V3C143,b47b65b8-0e74-44d2-babf-0454987ddcb0,cut_in,33365;33323,0.0,3.0,True,3.0.0,FP,"[S] Xe đỏ đi thẳng giữ làn bên phải, chính xe xanh chuyển làn sang phải vào sau xe đỏ."
+V3C144,b4ae15f2-1ed6-48a4-a566-8496977e5117,cut_in,19282;19403,1.5,4.5,False,3.0.0,TP,[S] Xe đỏ từ bên trái dịch sang vào ngay trước xe xanh trước đoạn đường cong và ở lại phía trước đến hết log.
+V3C145,b624a239-963d-47f0-9379-8986d00df5c2,cut_in,66135;66596,8.1,10.9,True,3.0.0,FP,"[S] Hai xe đi trên hai làn kề, xe đỏ giữ giữa làn của nó; chỉ xe xanh hơi lệch về phía xe đỏ cuối log."
+V3C146,b7302562-7a1e-40be-b505-04bb1200c68a,cut_in,24482;24534,5.6,8.6,False,3.0.0,FP,"[S] Xe đỏ giữ giữa làn của nó, chính xe xanh chuyển làn sang trái vào sau xe đỏ."
+V3C147,b7587435-730a-4dc2-a420-b56e89feb3e2,cut_in,106239;106246,3.6,6.6,False,3.0.0,FP,"[S] Xe đỏ chạy cắt qua trên đường ngang, xe xanh đang chờ rồi tự rẽ vào sau xe đỏ."
+V3C148,b87f5b81-6f90-4828-96ff-99d84ff1482b,cut_in,75996;72891,5.9,8.9,False,3.0.0,FP,"[S] Xe đỏ rẽ từ đường ngang cắt qua làn xe xanh sang làn phía bên kia, không ở lại phía trước."
+V3C149,b8ad6a23-45f7-431d-b9af-e6cd31b590f9,cut_in,AV;150707,3.0,6.0,False,3.0.0,TP,[S] Xe đỏ (AV) từ làn phải chuyển qua vạch vào trước xe xanh đang giữ làn và ở lại phía trước.
+V3C150,b9b1a54a-cb1e-432c-9ae9-ed44702a0c4b,cut_in,84160;AV,5.6,8.6,False,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển vào trước AV đang đi thẳng ở khoảng cách gần và đi tiếp cùng làn.
+V3C151,bc74c619-5664-4dcb-b9c9-b3e87b0b46ab,cut_in,6100;6248,3.8,6.8,False,3.0.0,TP,"[S] Xe đỏ đang đứng ở bên trái rồi đánh lái vào ngay trước xe xanh, ở trong đường đi vài giây rồi mới lệch dần ra lại bên trái."
+V3C152,bdf617fa-ecd9-4596-a1e2-b5754ee83e35,cut_in,AV;12992,6.2,9.2,False,3.0.0,FP,"[U] AV đã ở làn 1500 từ 5 s; xe xanh đến 9,5 s mới vào làn đó phía sau AV, tức xe xanh nhập vào."
+V3C153,c214070e-dc82-4e81-a501-7be674ecb4e4,cut_in,147713;147675,5.3,8.3,False,3.0.0,FP,"[S] Xe đỏ giữ giữa làn của nó, chính xe xanh chuyển làn sang trái vào sau xe đỏ."
+V3C154,c5d6042e-470c-4fc6-a835-c173921bf62a,cut_in,12668;12501,7.0,10.0,True,3.0.0,FP,"[S] Xe đỏ giữ giữa làn của nó theo đường cong, chính xe xanh chuyển làn sang phải vào sau xe đỏ."
+V3C155,c5d6042e-470c-4fc6-a835-c173921bf62a,cut_in,12501;12680,7.8,10.8,True,3.0.0,TP,[S] Nắn theo làn thì xe đỏ từ làn trái chuyển qua vạch vào trước xe xanh đang giữ làn và ở lại phía trước.
+V3C156,c5d6042e-470c-4fc6-a835-c173921bf62a,cut_in,12682;11351,8.0,10.9,True,3.0.0,FP,"[S] Xe đỏ giữ giữa làn của nó, chính xe xanh dịch sang trái qua vạch về phía làn xe đỏ."
+V3C157,c86f2ef2-0695-4dfa-a878-320869307217,cut_in,39485;39977,0.7,3.7,True,3.0.0,FP,"[S] Xe đỏ giữ làn của nó, chính xe xanh chuyển làn sang trái vào sau xe đỏ."
+V3C158,c86f2ef2-0695-4dfa-a878-320869307217,cut_in,39977;39973,2.8,5.8,False,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển qua vạch vào trước xe xanh đang giữ làn và ở lại phía trước nhiều giây.
+V3C159,cbdea077-1d97-4ead-a9df-1f8e56365205,cut_in,AV;123904,3.5,6.5,False,3.0.0,FP,"[S] Xe đỏ (AV) đi thẳng giữ làn, chính xe xanh lệch sang phải vào sau xe đỏ rồi rẽ phải."
+V3C160,cbdea077-1d97-4ead-a9df-1f8e56365205,cut_in,123737;123902,3.7,6.7,False,3.0.0,FP,"[S] Xe đỏ đi giữ làn bên phải, chính xe xanh dịch dần sang phải vào sau xe đỏ."
+V3C161,cbdea077-1d97-4ead-a9df-1f8e56365205,cut_in,123904;123950,5.3,8.3,False,3.0.0,TP,"[S] Xe đỏ từ làn trái chuyển qua vạch vào trước xe xanh, ở phía trước khoảng 2 s rồi mới rẽ phải ở giao lộ."
+V3C162,cc530c26-504c-4ec2-87a3-bd0823c3e2c2,cut_in,101478;101730,7.0,10.0,True,3.0.0,TP,[S] Xe đỏ từ làn trái chuyển qua vạch vào trước xe xanh đang giữ làn rồi đi nhanh phía trước.
+V3C163,cea72fcb-3a59-4169-940c-e15836d2e243,cut_in,AV;93666,0.3,3.3,True,3.0.0,TP,"[S] Xe đỏ (AV) từ bên phải lấn vào ngay trước xe xanh đang chạy chậm, ở trong đường đi vài giây rồi mới quay lại bên phải."
+V3C164,cea72fcb-3a59-4169-940c-e15836d2e243,cut_in,93841;93786,4.8,7.8,False,3.0.0,FP,"[S] Hai xe đi lệch nhau, xe đỏ vẫn ở phần làn bên trái; chính xe xanh lượn về phía xe đỏ rồi lệch ra."
+V3C165,d0187a86-2ccd-4bb3-88e8-a6f8782b584c,cut_in,162354;162604,5.0,8.0,False,3.0.0,FP,"[S] Xe đỏ giữ làn của nó, chính xe xanh chuyển làn sang trái vào sau xe đỏ."
+V3C166,d2ffad86-c835-4065-aced-43bfb46a3c93,cut_in,3388;3814,6.9,9.9,True,3.0.0,FP,"[S] Hai xe ở hai làn kề, xe đỏ giữ làn phải và không vào làn xe xanh trước khi xe xanh rẽ phải."
+V3C167,d5d0884f-51e9-4762-b1cc-337089ea2220,cut_in,23250;23278,6.5,9.5,True,3.0.0,FP,"[S] Xe đỏ đi giữ làn bên phải, chính xe xanh dịch sang phải vào sau xe đỏ."
+V3C168,d83bd05f-0091-4172-951e-95c66942d316,cut_in,191345;192165,4.2,7.2,False,3.0.0,FP,"[S] Nắn theo làn thì xe đỏ giữ giữa làn, chính xe xanh chuyển sang trái vào sau xe đỏ."
+V3C169,d948170e-2331-4212-8258-33a8e5636b81,cut_in,AV;164134,4.3,7.3,False,3.0.0,FP,"[S] Trên khúc cua, xe đỏ (AV) giữ giữa làn của nó, chính xe xanh chuyển sang làn đó vào sau xe đỏ."
+V3C170,dc4050f2-c36f-43e9-bc2d-73b19d098171,cut_in,105057;104427,3.9,6.9,False,3.0.0,FP,"[S] Xe đỏ đi giữ làn bên phải, chính xe xanh chuyển sang phải vào sau xe đỏ rồi rẽ phải."
+V3C171,dc4d6939-5f0e-4c0b-bc3a-6ee2dac605d4,cut_in,120742;120637,4.5,7.5,False,3.0.0,TP,[S] Xe đỏ từ làn trái chuyển qua vạch vào trước xe xanh đang giữ làn (khoảng hở khoảng 2 s) và ở lại phía trước.
+V3C172,dd10f7aa-4512-423d-8b0a-a7a027f01e6a,cut_in,AV;18015,0.0,3.0,True,3.0.0,FP,"[S] Xe đỏ (AV) đi thẳng giữ làn, chính xe xanh tăng tốc rồi chuyển sang phải vào sau xe đỏ."
+V3C173,dd10f7aa-4512-423d-8b0a-a7a027f01e6a,cut_in,17942;18244,2.8,5.8,False,3.0.0,FP,"[S] Xe đỏ đi thẳng giữ làn, chính xe xanh chuyển làn sang trái vào sau xe đỏ."
+V3C174,dd10f7aa-4512-423d-8b0a-a7a027f01e6a,cut_in,18244;17968,3.9,6.9,False,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển qua vạch vào ngay trước xe xanh đang giữ làn và ở lại phía trước.
+V3C175,e071ade1-2f57-4c54-9ec6-d9d8a6694a85,cut_in,33877;34664,2.7,5.7,False,3.0.0,FP,"[S] Xe đỏ giữ làn của nó, chính xe xanh dịch qua vạch sang phía làn xe đỏ khi hai xe cùng dừng lại."
+V3C176,e14beb73-9e1b-419d-bb94-29d1d733849b,cut_in,108291;108448,4.4,7.4,False,3.0.0,TP,[S] Xe đỏ từ phía làn trái đánh sang vào trước xe xanh đang giữ làn (khoảng hở khoảng 2 s) và ở lại phía trước.
+V3C177,e2490366-857a-4e79-a8bd-e34dcac3088f,cut_in,128069;127688,2.4,5.4,False,3.0.0,FP,"[S] Xe đỏ giữ giữa làn của nó, chính xe xanh chuyển làn sang trái vào sau xe đỏ."
+V3C178,e2490366-857a-4e79-a8bd-e34dcac3088f,cut_in,127688;AV,3.3,6.3,False,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển qua vạch vào trước AV đang đi thẳng và ở lại phía trước.
+V3C179,e2b21342-ae34-49ca-b8ec-0e4b58e8577d,cut_in,219460;AV,1.6,4.6,False,3.0.0,TP,[S] Xe đỏ từ làn trái chuyển qua vạch vào trước AV đang giữ làn (khoảng hở khoảng 2 s) và ở lại phía trước.
+V3C180,e3aafd39-4a65-435b-a972-f9934f1cbc49,cut_in,109767;109822,2.2,5.2,False,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển qua vạch vào trước xe xanh đang giữ làn và ở lại phía trước.
+V3C181,e3fffdd5-1b36-4291-8f5e-dd971dc676e9,cut_in,46200;46223,4.7,7.7,False,3.0.0,FP,"[S] Xe đỏ đi thẳng giữ làn, chính xe xanh chuyển sang trái về phía làn xe đỏ."
+V3C182,e5566713-f9d3-471c-9b5c-54f43758dcfd,cut_in,16637;15987,5.2,8.2,False,3.0.0,FP,"[S] Xe đỏ đi thẳng theo làn, chính xe xanh dịch sang trái về phía xe đỏ."
+V3C183,e7c53311-f003-4cec-bbe2-8f9fab4e8dec,cut_in,78091;77989,8.2,10.9,True,3.0.0,FP,"[S] Nắn theo làn thì hai xe đi song song trên hai làn kề, không xe nào vào làn xe kia."
+V3C184,eab50b9f-a154-48a8-845c-26aeb7e392bf,cut_in,130832;131758,2.2,5.2,False,3.0.0,TP,[S] Xe đỏ từ làn trái chuyển qua vạch vào trước xe xanh đang giữ làn và ở lại phía trước.
+V3C185,eab50b9f-a154-48a8-845c-26aeb7e392bf,cut_in,AV;130832,2.3,5.3,False,3.0.0,FP,"[S] Xe đỏ (AV) đi thẳng giữ làn, chính xe xanh chuyển sang phải vào sau xe đỏ."
+V3C186,ecc655c2-548e-45df-9d18-8eb1b0e58dae,cut_in,129294;129070,8.4,10.9,True,3.0.0,TP,"[S] Xe đỏ từ làn trái chuyển qua vạch vào trước xe xanh đang giữ làn và ở lại đến hết log (khoảng 1,5 s)."
+V3C187,ef775c0a-82a0-45b7-b8bc-fa62c8ee2e1c,cut_in,145193;145230,2.9,5.9,False,3.0.0,TP,"[S] Xe đỏ từ làn phải chuyển qua vạch vào trước xe xanh, xe xanh giảm tốc và đi theo sau."
+V3C188,f07b138b-7f8c-4ade-8758-e0707d34e2d0,cut_in,124309;124254,6.0,9.0,False,3.0.0,FP,"[S] Xe đỏ giữ giữa làn của nó, chính xe xanh chuyển làn sang trái vào sau xe đỏ."
+V3C189,f08e4721-fc2f-40fc-87ff-8e735d9becda,cut_in,AV;22533,5.7,8.7,False,3.0.0,TP,[S] Xe đỏ (AV) từ làn phải đi chéo vào ngay trước xe xanh đang chạy chậm và ở lại phía trước.
+V3C190,f4c7a3d2-3f03-4bef-ba35-8412e2942926,cut_in,15215;12569,2.5,5.5,False,3.0.0,TP,"[S] Trên đoạn đường cong, xe đỏ từ làn trái chuyển qua vạch vào trước xe xanh đang giữ làn và ở lại phía trước."
+V3C191,f4d02e5e-488b-48c1-9610-814dd04862f0,cut_in,134885;135089,6.6,9.6,True,3.0.0,TP,[S] Xe đỏ đang bò ở bên trái rồi đánh sang vào trước xe xanh đang chạy tới và ở lại phía trước.
+V3C192,f5aa288b-b398-4c9f-837b-8a2ef15f2bb1,cut_in,AV;49765,0.1,3.1,True,3.0.0,FP,[R] Xe đỏ đi ra từ đường nhánh; log bắt đầu khi đang rẽ nên chỉ đo được lệch 41-47°; không phải chen làn.
+V3C193,f6445865-7b38-4222-b03d-3b6e3665e06a,cut_in,52212;52227,7.7,10.7,True,3.0.0,FP,"[S] Nắn theo làn thì xe đỏ giữ giữa làn, chính xe xanh chuyển sang trái về phía làn xe đỏ."
+V3C194,f6445865-7b38-4222-b03d-3b6e3665e06a,cut_in,52227;52175,7.9,10.9,True,3.0.0,TP,"[S] Xe đỏ từ làn phải chuyển qua vạch vào trước xe xanh đang giữ làn và ở lại đến hết log (khoảng 1,5 s)."
+V3C195,f8ad4657-2cbd-485e-958d-8822cb4ec109,cut_in,99121;99124,8.4,10.9,True,3.0.0,FP,"[S] Xe đỏ giữ giữa làn bên phải, chỉ xe xanh dịch dần sang phải về phía xe đỏ."
+V3C196,fa4f8a53-7268-41c2-9538-d003d9d79407,cut_in,101108;AV,7.8,10.8,True,3.0.0,TP,[S] Xe đỏ từ làn trái chuyển qua vạch vào trước AV đang đi thẳng và ở lại phía trước.
+V3C197,fdacf3e3-b2f5-48b0-83b2-bffedb7ed6c2,cut_in,85694;AV,5.6,8.6,False,3.0.0,TP,[S] Xe đỏ từ làn phải chuyển qua vạch vào trước AV đang đi thẳng và ở lại phía trước.
+V3C198,fee3f7b2-cf1d-4e18-9f43-dbdc7cb623d4,cut_in,164844;AV,5.1,8.1,False,3.0.0,FP,"[S] Xe đỏ giữ làn bên phải, chính AV (xe xanh) chuyển sang phải vào sau xe đỏ."
+V3C199,fee3f7b2-cf1d-4e18-9f43-dbdc7cb623d4,cut_in,AV;164815,7.0,10.0,True,3.0.0,TP,[S] Xe đỏ (AV) từ làn trái chuyển qua vạch vào trước xe xanh đang giữ làn và ở lại phía trước.

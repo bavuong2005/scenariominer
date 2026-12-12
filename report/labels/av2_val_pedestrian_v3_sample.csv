@@ -1,0 +1,201 @@
+event_id,scene_id,event_type,track_ids,start_time,end_time,near_edge,detector_version,human_label,label_note
+V3P000,013b721e-322b-4e5c-91f2-3c455c1196ec,pedestrian_crossing,42131,3.6,9.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường phía nam giao lộ, cắt ngang các làn của đường dọc."
+V3P001,013c7009-91c3-42e8-8ef2-8633d90f7d95,pedestrian_crossing,153701,1.2,10.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường cắt ngang các làn đường dọc, tốc độ 1–1,6 m/s."
+V3P002,0215f173-8164-4cef-b51c-fea24c98cba9,pedestrian_crossing,7289,3.7,9.6,True,3.0.0,TP,"[S] Đi theo vạch qua đường phía đông, cắt ngang đường ngang."
+V3P003,05b50819-9766-44fa-8f3a-eede29624068,pedestrian_crossing,6887,4.6,7.0,False,3.0.0,TP,"[S] Bước từ góc vào vạch qua đường, đi cắt vào làn khoảng 2–3 m với tốc độ đi bộ."
+V3P004,0626772a-ae37-46ab-94ce-ba43e9e76442,pedestrian_crossing,66044,2.6,7.6,False,3.0.0,TP,[S] Không có vạch nhưng đi chéo cắt qua nhiều đường làn.
+V3P005,095e3f62-bb14-4a61-be96-bab4e273ad0f,pedestrian_crossing,42909,3.1,8.0,False,3.0.0,TP,[S] Đi vào vạch qua đường và cắt ngang làn.
+V3P006,096a0077-e9a5-49f1-b024-6bf80bffcc9e,pedestrian_crossing,65750,5.9,10.9,True,3.0.0,TP,[S] Đi trên vạch qua đường cắt ngang các làn ở giao lộ.
+V3P007,0aab92f6-5222-4ca5-8f86-78b5cfd30198,pedestrian_crossing,33264,5.8,10.5,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P008,0d986187-8392-4e0f-977c-6e7def5f0c15,pedestrian_crossing,82556,0.2,2.6,True,3.0.0,TP,"[S] Đi cắt ngang làn ngay cạnh vạch qua đường, dịch chuyển hơn 2 m."
+V3P009,10943743-6694-4715-9f26-911eebe87cbc,pedestrian_crossing,59342,8.2,10.9,True,3.0.0,TP,"[S] Đi chéo cắt qua đường làn ở khu vực giao lộ, tốc độ đi bộ."
+V3P010,11ea36ee-9a0c-4011-acae-1326a7752812,pedestrian_crossing,32042,0.2,1.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn khoảng 2,5 m."
+V3P011,120e89e3-8c06-4220-89ed-3a199b1bc907,pedestrian_crossing,116069,0.8,5.1,True,3.0.0,TP,"[S] Đi cắt chéo ngang làn giữa đường, dịch chuyển hơn 2 m rồi chậm lại."
+V3P012,120e89e3-8c06-4220-89ed-3a199b1bc907,pedestrian_crossing,116088,1.7,8.9,False,3.0.0,TP,[S] Đi trên vạch qua đường cắt ngang các làn.
+V3P013,12f44fa7-c00e-4b65-80f1-c3a2c8801d2e,pedestrian_crossing,25386,0.0,9.6,True,3.0.0,TP,"[S] Băng giữa đoạn đường, cắt ngang nhiều làn."
+V3P014,1388243c-7884-4339-9573-1a9c8a778fbb,pedestrian_crossing,28058,9.2,10.9,True,3.0.0,TP,[S] Trong cửa sổ người đi bộ bước từ lề vào vạch qua đường và cắt qua vạch làn.
+V3P015,13a51943-9c08-4bb8-9745-98ca5c6d73c4,pedestrian_crossing,29919,6.6,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P016,146342ee-8966-48e7-ae31-4cf7d3404774,pedestrian_crossing,14197,0.0,10.0,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang toàn bộ đường."
+V3P017,1479fd24-3e58-403c-a404-6572efbdb929,pedestrian_crossing,23285,7.6,10.9,True,3.0.0,TP,"[S] Đi cắt ngang các làn rẽ ở giao lộ, cạnh vạch qua đường."
+V3P018,15701eb4-012c-49f6-a65a-70f5551af52e,pedestrian_crossing,209836,0.0,1.8,True,3.0.0,TP,[S] Trong cửa sổ người đi bộ cắt qua làn ngoài cùng để ra khỏi đường.
+V3P019,15701eb4-012c-49f6-a65a-70f5551af52e,pedestrian_crossing,209850,6.3,10.2,True,3.0.0,FP,"[S] Đi dọc theo đường ngoài phần xe chạy, song song mép làn, không băng qua."
+V3P020,1724a92f-6400-41e9-9580-2af372bd7ef9,pedestrian_crossing,7208,0.0,5.6,True,3.0.0,TP,[S] Trong cửa sổ đi trên vạch qua đường cắt ngang các làn.
+V3P021,1782e8a6-42f5-414a-b33a-f3cf96c54d27,pedestrian_crossing,113640,0.1,3.2,True,3.0.0,FP,"[U] Trong cửa sổ ở đầu vạch phía lề: chỉ 22% thời gian trên đường; cả track chỉ đi 0,3 m trong làn."
+V3P022,186415fb-06fa-49ff-937c-728dbe399a66,pedestrian_crossing,29838,0.0,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang toàn bộ đường."
+V3P023,18b732d2-7a2d-4f70-a8b5-7aa134c79e5e,pedestrian_crossing,90447,0.1,5.1,True,3.0.0,TP,"[S] Băng giữa đoạn đường, cắt chéo ngang các làn."
+V3P024,1a508a6a-863f-4cfb-b839-95940cde15e7,pedestrian_crossing,286747,9.1,10.7,True,3.0.0,TP,"[S] Đi cắt ngang làn đường dọc, dịch chuyển hơn 2 m với tốc độ đi bộ."
+V3P025,1b96c5b9-a009-4377-8149-f6e734581c6f,pedestrian_crossing,67751,7.6,9.2,False,3.0.0,FP,"[U] Có băng qua ngoài vạch ở 0-7 s, nhưng cửa sổ sự kiện 7,6-9,2 s rơi vào lúc đã lên lề; không trùng thời gian nên FP theo R23."
+V3P026,1cf7f453-40da-46ff-b16e-cff4f988de91,pedestrian_crossing,36905,6.8,10.8,True,3.0.0,TP,"[S] Băng giữa đoạn đường, cắt vuông góc các làn."
+V3P027,1dd7bd0d-5778-4bf8-bce8-659944cbcd1c,pedestrian_crossing,41011,0.0,8.0,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P028,24db122f-ddbe-434e-8295-f7db61b14dc6,pedestrian_crossing,13782,7.9,10.3,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn hơn 2 m."
+V3P029,27573300-979b-4074-b1bc-23522bb1befa,pedestrian_crossing,11046,0.4,2.8,True,3.0.0,FP,[U] 0% thời gian trên đường trong cửa sổ; ngoài cửa sổ đi gần dọc làn (lệch 27°).
+V3P030,27c09020-f659-48e6-b4f4-be793fab1dcf,pedestrian_crossing,10974,0.1,2.1,True,3.0.0,TP,[S] Đi từ vạch qua đường cắt chéo qua các làn.
+V3P031,28bdcdc4-83bf-40b8-af48-1ee05ead2bf4,pedestrian_crossing,2689,6.5,8.9,False,3.0.0,?,"[U] Track 2,4 s, chỉ xuống vạch phía đường trong 0,5 s cuối; không thấy rõ có băng qua."
+V3P032,29487b39-e869-483e-ab7c-2100b7de0dca,pedestrian_crossing,41408,1.7,9.2,False,3.0.0,TP,"[S] Băng giữa đoạn đường, cắt ngang nhiều làn."
+V3P033,29e8cf86-074f-486a-aadc-33249af2bfd0,pedestrian_crossing,69856,0.1,1.6,True,3.0.0,FP,"[U] 0% trên đường, đứng ở góc chỗ hai vạch gặp nhau."
+V3P034,2b4a46d0-a0e0-47e8-a5ae-28d0efa61034,pedestrian_crossing,46229,4.8,10.8,True,3.0.0,TP,"[S] Đi theo vạch qua đường cắt ngang đường ngang, tốc độ 2–2,4 m/s."
+V3P035,2c296845-c228-4f2e-867f-3dfa912ab69d,pedestrian_crossing,128137,5.2,8.8,False,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P036,2d85ecf8-5c74-417d-9b1e-13c56ae4cca1,pedestrian_crossing,69331,0.0,3.6,True,3.0.0,TP,[S] Trong cửa sổ đi trên vạch qua đường cắt ngang các làn.
+V3P037,2d968359-bf81-4216-bc30-91d226d2ef27,pedestrian_crossing,12538,0.1,2.5,True,3.0.0,TP,"[S] Đi trên vạch qua đường hơn 3 m, cắt ngang đường."
+V3P038,2dd9de23-293e-4737-af7b-050f9f541274,pedestrian_crossing,114381,1.0,4.5,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P039,2e3b465d-3eae-41d2-9586-4b96c4c3a659,pedestrian_crossing,58677,0.5,3.5,True,3.0.0,TP,[S] Đi trên vạch qua đường hơn 2 m với tốc độ đi bộ.
+V3P040,2ff4d4f4-db09-4a40-84c3-4be10c683846,pedestrian_crossing,18920,8.4,10.6,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn khoảng 2,5 m."
+V3P041,302ef007-9543-4b3b-8704-070b3f5b9985,pedestrian_crossing,9554,7.2,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P042,31508744-f4ea-4d94-83fe-05c0de7a43dd,pedestrian_crossing,142318,0.1,4.5,True,3.0.0,TP,"[S] Đi trên vạch qua đường hơn 3 m, cắt vào các làn."
+V3P043,32135785-a0e2-495d-953f-b966fcc6873c,pedestrian_crossing,85302,8.3,10.5,True,3.0.0,TP,"[S] Băng giữa đoạn đường, cắt chéo ngang các làn."
+V3P044,321f1bf0-9e67-4c50-b7a0-292f7ca69bba,pedestrian_crossing,129622,2.2,3.7,False,3.0.0,?,"[S] Cửa sổ ngắn người đi bộ đi sát mép đường về phía đầu vạch qua đường, không rõ đã xuống phần xe chạy hay còn trên lề."
+V3P045,32281609-df72-40d9-a443-df168e53128b,pedestrian_crossing,67184,6.5,8.9,False,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P046,350618a3-c6f0-4dd5-817a-a3cee52f06cf,pedestrian_crossing,186205,8.6,10.0,True,3.0.0,TP,"[S] Đi vào vạch qua đường, cắt chéo qua đường làn khoảng 3 m."
+V3P047,35f2037f-a197-496f-a097-3bbe228c5927,pedestrian_crossing,28235,0.2,2.9,True,3.0.0,TP,"[S] Đi cắt ngang các làn ở giao lộ, dịch chuyển khoảng 3 m."
+V3P048,364cd341-9ef0-4538-a27a-b880f4f1d775,pedestrian_crossing,11287,0.0,7.5,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P049,380b364b-13d1-4e31-98d6-312a709ffb20,pedestrian_crossing,34039,0.0,5.1,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P050,38478509-f091-48a1-8b2a-ce86b4016045,pedestrian_crossing,103573,0.1,7.1,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P051,3b684c81-c005-4350-90f7-a082f955e4e5,pedestrian_crossing,6346,4.1,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P052,3b82bbad-a6e3-4c54-90d6-8735dcffd333,pedestrian_crossing,13273,3.9,6.8,False,3.0.0,TP,[S] Bước từ lề vào vạch qua đường và cắt qua mép làn.
+V3P053,3fb22c3e-00b1-46f5-b70b-dc778327d9e2,pedestrian_crossing,5815,0.1,6.5,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang đường."
+V3P054,40805b91-ad5c-481f-8a74-d9d6812a5527,pedestrian_crossing,160874,0.0,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang toàn bộ đường."
+V3P055,44c87b1f-83cf-4bb3-8ebc-aed4b140f6c1,pedestrian_crossing,116435,3.8,6.7,False,3.0.0,TP,[S] Đi trên vạch qua đường vài mét dù tốc độ lên xuống.
+V3P056,46e6fa5f-51e1-4c5f-b4f0-e3dc98478805,pedestrian_crossing,152335,0.0,6.2,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P057,46e8a2d8-4151-4892-a9a2-8d2ca4b84f21,pedestrian_crossing,111200,2.6,10.9,True,3.0.0,TP,"[S] Đi theo vạch qua đường, cắt ngang các làn."
+V3P058,49bafdcd-89dd-4359-8f3f-18200ed54a88,pedestrian_crossing,85517,9.2,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường gần 3 m, cắt ngang làn."
+V3P059,4b7c972a-0bd8-4f54-87bf-3e7a2cf70ace,pedestrian_crossing,59348,1.8,9.7,True,3.0.0,TP,"[S] Đi chéo cắt ngang đường cạnh giao lộ, dịch chuyển nhiều mét."
+V3P060,4b80fea2-d5f5-4691-ba67-6b2a1c44b543,pedestrian_crossing,159703,0.0,7.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P061,4cb7d121-c7f3-4ea2-8895-a0ad8d482e61,pedestrian_crossing,33880,4.4,8.0,False,3.0.0,TP,[S] Đi cắt ngang đường nhánh phía đông ra đầu vạch qua đường.
+V3P062,4ddf63f3-63dc-414d-86df-b3d77b8a2b71,pedestrian_crossing,33554,0.1,5.8,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P063,4e628884-6e28-41c7-b95d-693a66b73579,pedestrian_crossing,99621,9.5,10.9,True,3.0.0,TP,[S] Đi từ vạch qua đường cắt chéo khoảng 3 m trên phần đường ở góc giao lộ (tốc độ chỉ vọt quá 3 m/s rất ngắn).
+V3P064,4ed5c7b2-c3d9-4684-8c9a-5b5af98548d7,pedestrian_crossing,128563,4.9,8.1,False,3.0.0,TP,"[S] Băng giữa đoạn đường, cắt ngang các làn."
+V3P065,51bdaac4-6ddc-4053-9a4d-3b489e056b96,pedestrian_crossing,140991,1.9,9.9,True,3.0.0,TP,[S] Đi dọc suốt vạch qua đường được tô vàng với tốc độ đi bộ (bản đồ không vẽ làn xe nào bị vạch này cắt qua).
+V3P066,51ecd5db-7a02-4753-b74c-228dffbc4e35,pedestrian_crossing,129354,8.9,10.7,True,3.0.0,FP,"[S] Tốc độ trước đó giữ trên 3 m/s nhiều giây (tới 5,5 m/s) nên đây là người đi xe đạp hoặc chạy nhanh."
+V3P067,534e016f-ee4f-4ae0-9854-58498d393423,pedestrian_crossing,26576,2.9,9.9,True,3.0.0,TP,[S] Đi dọc theo vạch qua đường được tô vàng với tốc độ đi bộ (bản đồ không vẽ làn xe nào bị vạch này cắt qua).
+V3P068,562a3176-48c2-4cc3-a0b5-d8b9b252bf89,pedestrian_crossing,68644,4.0,6.2,False,3.0.0,TP,"[S] Đi từ lề cắt vào các làn về phía giao lộ, dịch chuyển hơn 2 m ngang qua vạch làn."
+V3P069,578b9e42-009d-4485-b127-868d33a033fc,pedestrian_crossing,4399,0.1,1.8,True,3.0.0,TP,"[S] Đi cắt ngang làn gần giao lộ khoảng 2,5 m."
+V3P070,58ff9463-3edd-400a-a4eb-fc3576d03d50,pedestrian_crossing,31327,1.2,3.1,True,3.0.0,TP,[S] Đi chéo cắt qua làn ngoài cùng giữa đoạn đường để ra khỏi đường.
+V3P071,58ff9463-3edd-400a-a4eb-fc3576d03d50,pedestrian_crossing,31365,8.9,10.8,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn khoảng 3 m."
+V3P072,592136a5-5420-4a3f-a602-12a2b88b8e14,pedestrian_crossing,6942,0.0,3.1,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P073,5bb1ff5f-0354-4b5e-bc8e-22e19922a28f,pedestrian_crossing,101112,8.2,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P074,605ef283-b1d0-4831-9ce2-f5a07b855c1d,pedestrian_crossing,17892,4.5,6.8,False,3.0.0,FP,[S] Tốc độ tăng liên tục lên 6 m/s khi đi xuyên giao lộ nên đây là người đi xe đạp hoặc xe điện.
+V3P075,63410409-3930-4ba5-b7b1-de6ea4cbac02,pedestrian_crossing,17874,5.3,9.6,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P076,6353c968-db10-4f54-8426-6a9f5fbbf4fb,pedestrian_crossing,45596,7.5,10.9,True,3.0.0,TP,"[S] Bước từ góc vào vạch qua đường, cắt qua mép làn hơn 2 m."
+V3P077,6409bab9-5f4b-4e42-a605-08bca704e56f,pedestrian_crossing,21791,4.1,6.1,False,3.0.0,TP,[S] Đi trên vạch qua đường khoảng 2 m với tốc độ đi bộ.
+V3P078,65408d77-4b4d-4f9e-bfad-3bc34040630f,pedestrian_crossing,52110,7.0,10.5,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P079,65f72eff-7e9c-450f-812c-33a0139fe7f8,pedestrian_crossing,126890,5.2,10.3,True,3.0.0,TP,[S] Đi vào vạch qua đường và cắt ngang các làn.
+V3P080,662b7034-3f08-4e5f-9fc8-7aeadcc54b11,pedestrian_crossing,8688,2.8,5.0,False,3.0.0,FP,[U] Trong cửa sổ ở đầu vạch phía lề: chỉ 9% thời gian trên đường.
+V3P081,66a080f5-3b40-4578-9727-29d41631b86f,pedestrian_crossing,239731,9.0,10.8,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P082,68960b5b-d6ab-4819-aefe-dacb4f1521fa,pedestrian_crossing,69244,3.6,5.7,False,3.0.0,TP,[S] Đi trên vạch qua đường vài mét cắt ngang các làn.
+V3P083,68be8d5b-5710-4179-a244-d1318010cce0,pedestrian_crossing,16903,0.0,4.9,True,3.0.0,TP,[S] Đi trên vạch qua đường cắt ngang các làn rồi lên lề.
+V3P084,69553b9e-36db-40f6-ac79-44bccfbd427f,pedestrian_crossing,4750,0.0,5.4,True,3.0.0,TP,[S] Đi trên vạch qua đường cắt ngang đường rồi lên lề.
+V3P085,6cbebe2b-9318-493d-87d3-e613e68aeeff,pedestrian_crossing,77112,1.4,6.0,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P086,6cbebe2b-9318-493d-87d3-e613e68aeeff,pedestrian_crossing,77144,2.3,5.7,False,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P087,6f5f2ac9-39d9-4c69-9898-478901cfe540,pedestrian_crossing,215827,5.3,9.5,True,3.0.0,TP,"[S] Đi cắt ngang đường nhánh ở giao lộ, dịch chuyển nhiều mét."
+V3P088,7037d5fa-0133-474e-857f-70839d3b0a04,pedestrian_crossing,102763,0.1,4.0,True,3.0.0,TP,[S] Đi trên vạch qua đường qua mép phần đường rồi lên lề.
+V3P089,70b7a7fa-c2b5-4c62-9147-8979901d9792,pedestrian_crossing,23783,0.0,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P090,71d7506d-2b60-449b-8247-beef191a3d89,pedestrian_crossing,85218,8.5,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường hơn 2 m, cắt ngang làn."
+V3P091,7321a25f-ff63-4021-a71d-f6bd17183760,pedestrian_crossing,19465,0.0,7.3,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P092,7325b158-2ee6-49cd-bf31-a967c50c34dd,pedestrian_crossing,57495,6.3,10.9,True,3.0.0,TP,[S] Đi trên vạch qua đường vài mét tới đảo/góc đường.
+V3P093,76f3f2e0-6dd1-4f8b-bd7a-d0ed5a7f4c18,pedestrian_crossing,73656,3.2,5.3,False,3.0.0,TP,"[S] Băng giữa đoạn đường, cắt chéo qua vạch làn."
+V3P094,772cb40c-ed7b-41f3-8be5-bcc0eededefb,pedestrian_crossing,18380,0.8,3.0,True,3.0.0,TP,"[S] Đi trên vạch qua đường từ phần đường ra góc, dịch chuyển khoảng 3 m."
+V3P095,7736bbf7-16c3-4b83-9f68-baef2663f719,pedestrian_crossing,60558,0.0,3.5,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P096,7736bbf7-16c3-4b83-9f68-baef2663f719,pedestrian_crossing,60857,6.7,8.4,False,3.0.0,TP,"[S] Đang ở trên vạch qua đường giữa các làn, dịch chuyển khoảng 2 m."
+V3P097,78407d93-2f60-44a2-bdd7-e54cfddd5b39,pedestrian_crossing,40853,3.1,7.7,False,3.0.0,TP,"[S] Đi trên vạch qua đường cắt ngang các làn, tốc độ nhanh nhưng vẫn dưới 3 m/s."
+V3P098,78525856-9e1d-4164-b5db-e4c18b889133,pedestrian_crossing,128216,6.1,10.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P099,7aae4f4c-dbaa-4e26-9a7e-98607eda59e2,pedestrian_crossing,144731,8.6,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường hơn 2 m, cắt ngang làn rẽ."
+V3P100,7cca0c47-4cd4-4946-a47e-4d83fe1d1dd0,pedestrian_crossing,46719,6.6,10.8,True,3.0.0,TP,[S] Đi vào vạch qua đường và cắt ngang làn.
+V3P101,7dc7f91a-bc73-4388-a0b0-cf5762097935,pedestrian_crossing,97859,0.3,4.1,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P102,7f6d88c9-98cb-4ee0-a014-9af2913636d8,pedestrian_crossing,19334,1.6,4.8,False,3.0.0,FP,"[S] Đi song song các làn đường dọc ở mép tây, chỉ lướt qua đầu vạch qua đường ở góc lề chứ không băng qua."
+V3P103,81393ab3-e66f-403c-ba75-8f220365979f,pedestrian_crossing,116223,0.3,5.3,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P104,837a7f8c-0f57-4cbe-acf8-1e4c6336b32a,pedestrian_crossing,123603,0.0,6.4,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang đường."
+V3P105,86e00dac-3d8d-4c25-9915-f54cce0d5559,pedestrian_crossing,8484,9.2,10.8,True,3.0.0,TP,"[S] Đi cắt ngang nhánh đường rẽ ở giao lộ (qua đường làn rẽ), dịch chuyển gần 3 m."
+V3P106,88db45ac-bbda-4d8d-bef6-9f27667588d3,pedestrian_crossing,134705,0.0,3.8,True,3.0.0,TP,[S] Đi cắt ngang các làn của nhánh đường ngang ở giao lộ.
+V3P107,899474b5-0994-4053-abc1-903e8f8af02c,pedestrian_crossing,82207,5.8,10.8,True,3.0.0,TP,[S] Đi trên vạch qua đường cắt ngang làn nhánh.
+V3P108,89f2444e-77d0-4914-88cc-49edbfc0a5a6,pedestrian_crossing,19921,2.5,5.1,False,3.0.0,TP,"[R] Trong cửa sổ đi dọc vạch cắt qua nhiều làn ở tốc độ 2–2,8 m/s; gai 4,5 m/s nằm sau cửa sổ."
+V3P109,89f2444e-77d0-4914-88cc-49edbfc0a5a6,pedestrian_crossing,20104,5.0,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P110,8a1cadd2-825f-486b-be36-174d7b868cc4,pedestrian_crossing,32438,0.0,1.9,True,3.0.0,TP,"[S] Đi cắt ngang làn đường nhánh khoảng 2,5 m."
+V3P111,8e0544e9-ebbb-4349-8c1e-3d64b0314abd,pedestrian_crossing,171151,1.8,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P112,9046e362-b2c1-4dd3-8d81-14047a3de3cc,pedestrian_crossing,70585,4.6,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P113,92f58bf0-6957-4dcd-8552-c2b2abff77fe,pedestrian_crossing,11451,0.0,2.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P114,94962af5-3dd6-4c47-992c-d005abba0c6e,pedestrian_crossing,117189,1.3,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang đường."
+V3P115,94bfdb45-163a-4428-85de-4e29d654caa1,pedestrian_crossing,50629,0.0,9.1,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P116,95bfe951-3367-4ed8-8a20-d1a0a1ca80ff,pedestrian_crossing,91379,7.8,10.3,True,3.0.0,TP,"[S] Đi trên vạch qua đường hơn 3 m, cắt ngang làn."
+V3P117,9883a79c-7532-4738-a79b-43c66aad84b8,pedestrian_crossing,25066,0.5,8.2,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P118,9883a79c-7532-4738-a79b-43c66aad84b8,pedestrian_crossing,25135,1.1,6.2,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P119,99b4c011-f350-4bbf-8154-75dddff72586,pedestrian_crossing,61088,0.0,1.8,True,3.0.0,TP,"[U] Cả cửa sổ ở trên đường và trong vạch, đi lệch 76° so với làn, được 2,6 m."
+V3P120,9a1cab3f-4cf1-43c6-8a09-60dab1a183da,pedestrian_crossing,18964,0.0,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P121,9b31366b-19c0-4f62-b124-7f8a5ec3480c,pedestrian_crossing,59026,8.4,9.8,True,3.0.0,TP,"[S] Băng ngoài vạch, cắt ngang các làn với tốc độ khoảng 2 m/s."
+V3P122,9c9e63d7-18bd-4213-ada9-66f02f53de78,pedestrian_crossing,147219,0.0,5.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P123,9ce3ab1f-f6e9-47c2-b236-c4250d8d1d65,pedestrian_crossing,41677,1.3,8.5,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang toàn bộ đường."
+V3P124,9ce3ab1f-f6e9-47c2-b236-c4250d8d1d65,pedestrian_crossing,41708,2.6,7.7,False,3.0.0,TP,"[S] Đi sát cạnh vạch qua đường, cắt ngang toàn bộ đường."
+V3P125,9d3fc081-26cd-47cf-b6b2-a8db77e7d2a1,pedestrian_crossing,113775,5.2,10.8,True,3.0.0,TP,[S] Đi từ góc vào vạch qua đường và cắt ngang làn.
+V3P126,9daec2df-9786-47a7-93ca-9433c8eb83c5,pedestrian_crossing,128877,8.5,10.9,True,3.0.0,TP,[S] Trong cửa sổ người đi bộ cắt ngang các làn của đường ngang sát cạnh vạch qua đường.
+V3P127,a0f3ebfd-3885-4d1b-bfcc-c885bdb93c1e,pedestrian_crossing,30385,5.1,6.9,False,3.0.0,TP,[S] Đi trên vạch qua đường khoảng 2 m với tốc độ đi bộ.
+V3P128,a3f2f941-f5e7-4afc-b4fc-4f80935455b6,pedestrian_crossing,56096,0.3,8.6,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang toàn bộ đường."
+V3P129,a4f4b946-7dd5-4095-be06-b3354203c84a,pedestrian_crossing,45139,3.5,10.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P130,a4f4b946-7dd5-4095-be06-b3354203c84a,pedestrian_crossing,45168,6.3,9.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P131,a4f4b946-7dd5-4095-be06-b3354203c84a,pedestrian_crossing,45194,9.1,10.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường hơn 2 m, cắt ngang làn."
+V3P132,a58dfa6f-6c2f-4c2c-80a3-14c19f8a6ea2,pedestrian_crossing,47643,0.0,1.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường khoảng 2,5 m, cắt ngang làn."
+V3P133,a82bac6e-a82f-4ba1-be75-4c66dee222f4,pedestrian_crossing,107606,0.0,3.0,True,3.0.0,TP,"[S] Băng giữa đoạn đường, cắt chéo ngang làn."
+V3P134,a862f17a-3596-4dc2-b77e-1ae529796ac7,pedestrian_crossing,49994,4.0,10.2,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P135,a862f17a-3596-4dc2-b77e-1ae529796ac7,pedestrian_crossing,50004,4.6,7.7,False,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P136,a99fb37b-fe08-49e3-8201-2c7b9b0b7870,pedestrian_crossing,70112,6.6,9.3,False,3.0.0,TP,"[S] Đi cắt ngang đường ở giao lộ ngay cạnh vạch qua đường, dịch chuyển vài mét."
+V3P137,ab9b3ab3-2dea-455a-9191-53d94c1700a9,pedestrian_crossing,42940,4.8,6.6,False,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P138,b0953cd1-49dd-48a2-81a3-485adec68edf,pedestrian_crossing,140596,2.4,4.7,False,3.0.0,TP,[S] Trong cửa sổ người đi bộ cắt ngang các làn ngay cạnh vạch qua đường.
+V3P139,b31bf5b6-320b-4588-93b7-fe5a67ce773b,pedestrian_crossing,53875,7.1,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P140,b31bf5b6-320b-4588-93b7-fe5a67ce773b,pedestrian_crossing,53880,7.5,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P141,b6c6d56f-59f5-4f18-a4cc-a5621f6fa1cf,pedestrian_crossing,18531,0.2,3.2,True,3.0.0,TP,[S] Đi trên vạch qua đường ở góc giao lộ khoảng 3 m.
+V3P142,b79f5258-7258-4217-a56e-2f6a16e87b5b,pedestrian_crossing,216605,0.0,7.2,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P143,b7f198e2-5c55-484e-bf6e-1869cdc65165,pedestrian_crossing,49914,8.9,10.9,True,3.0.0,?,"[S] Đi ngắn khoảng 2,5 m ở góc đường ngoài vạch qua đường, sát mép làn nên không rõ có bước xuống phần xe chạy không."
+V3P144,b884ea90-41ba-41c2-a7d0-5b0671b9db02,pedestrian_crossing,123607,0.8,10.1,True,3.0.0,TP,[S] Đi vào vạch qua đường và cắt ngang đường.
+V3P145,b95ddc50-516c-4bc7-9259-dec7bb8f004e,pedestrian_crossing,11812,0.0,2.5,True,3.0.0,TP,"[S] Trong cửa sổ đi trên vạch qua đường, cắt ngang làn ra khỏi đường."
+V3P146,ba243135-32f0-4357-8046-91f127723129,pedestrian_crossing,133919,0.6,3.7,True,3.0.0,TP,"[S] Đi cắt ngang đường nhánh tại giao lộ, dịch chuyển vài mét."
+V3P147,ba8fca47-80ed-46d4-84bb-91b2b6280907,pedestrian_crossing,161015,7.6,10.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường ở góc giao lộ khoảng 3 m, cắt qua vạch làn."
+V3P148,bc368991-f4d5-4fd3-9eca-82ace4ec8445,pedestrian_crossing,118434,8.2,10.9,True,3.0.0,TP,"[S] Đi theo mép vạch qua đường, cắt ngang làn."
+V3P149,bdc1662d-2c0d-433b-8905-751a1bc0d335,pedestrian_crossing,3067,2.7,3.7,False,3.0.0,TP,"[S] Băng giữa đoạn đường, đi chéo cắt ngang vạch làn."
+V3P150,c09b3458-a491-49f2-b33c-1807469bb410,pedestrian_crossing,26856,1.7,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P151,c09b3458-a491-49f2-b33c-1807469bb410,pedestrian_crossing,26951,4.0,5.5,False,3.0.0,?,"[S] Track rất ngắn, người đi bộ chỉ dịch khoảng 1,8–2 m từ mép đường vào góc vạch nên chưa thấy rõ việc băng qua."
+V3P152,c1d2cb90-20cb-4dae-aafe-8339c3e70915,pedestrian_crossing,174874,0.0,2.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường khoảng 2,5 m, cắt ngang làn."
+V3P153,c46ea5a4-da83-4457-bf14-9eac0b3dd732,pedestrian_crossing,41468,0.1,1.8,True,3.0.0,TP,[S] Đi trên vạch qua đường cắt ngang làn.
+V3P154,c674ca5e-dc09-4580-a16c-21c24d59c73b,pedestrian_crossing,75188,0.0,2.8,True,3.0.0,FP,[U] 0% trên đường trong toàn bộ track.
+V3P155,c67796aa-d2eb-4cf5-9442-476bdfbc1307,pedestrian_crossing,78893,6.4,9.0,False,3.0.0,?,"[S] Trong cửa sổ người đi bộ mới đi từ góc đường vào đầu vạch qua đường, chưa rõ đã xuống phần xe chạy."
+V3P156,cf221f7a-09b1-485d-aa38-67b0e0151b7c,pedestrian_crossing,37200,5.5,10.4,True,3.0.0,TP,[S] Băng cắt ngang toàn bộ đường tại giao lộ không vạch.
+V3P157,d0ccd45f-3002-4780-b0aa-e6e720b2f827,pedestrian_crossing,53644,0.0,9.0,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P158,d0cd2838-a95d-4a29-9217-949058c7c670,pedestrian_crossing,53711,1.5,6.7,False,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang đường nhánh."
+V3P159,d1862880-5ab8-4307-a606-b0736b55d188,pedestrian_crossing,172526,7.8,10.7,True,3.0.0,TP,[S] Đi cắt ngang các làn của nhánh phía bắc giao lộ.
+V3P160,d22287c4-b3f1-48fb-82ed-ecd328b082dd,pedestrian_crossing,82581,5.8,10.4,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P161,d4d480d0-9047-4592-9444-daafa962f337,pedestrian_crossing,74228,0.1,2.3,True,3.0.0,TP,"[S] Đi trên vạch qua đường khoảng 2,5 m, cắt ngang làn."
+V3P162,d5ceccfb-fd8b-4463-a5f4-cd76bb8cbe9c,pedestrian_crossing,119888,3.8,9.2,False,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P163,d6845f09-7e8c-4c57-979c-42eb2db553d0,pedestrian_crossing,82510,0.0,2.8,True,3.0.0,TP,"[S] Trong cửa sổ đi trên vạch qua đường, cắt ngang làn ra khỏi đường."
+V3P164,d6845f09-7e8c-4c57-979c-42eb2db553d0,pedestrian_crossing,82490,0.0,3.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P165,d7e38254-7bc9-4a22-abfd-72f966b33fb3,pedestrian_crossing,141936,1.4,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang toàn bộ đường."
+V3P166,d877e8e8-6b6c-46cd-981c-9fc1ef26831c,pedestrian_crossing,80893,7.0,9.1,False,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P167,dcd4e19a-9969-46bc-b040-5d79320e599b,pedestrian_crossing,62895,0.1,2.2,True,3.0.0,TP,"[S] Băng giữa đoạn đường, cắt ngang làn."
+V3P168,dcd4e19a-9969-46bc-b040-5d79320e599b,pedestrian_crossing,63091,9.2,10.9,True,3.0.0,TP,"[S] Băng ngang đường nhánh cạnh giao lộ, đi từ mép làn này sang mép làn kia."
+V3P169,dcdac143-1e81-4b38-bd5d-20afb9c16bfc,pedestrian_crossing,131303,0.0,4.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P170,de9b08d9-2312-416e-9b6f-433a55ac3cde,pedestrian_crossing,20372,5.2,8.6,False,3.0.0,TP,"[S] Băng giữa đoạn đường, đi chéo cắt ngang làn dù tốc độ lên xuống."
+V3P171,df928f7d-efe4-4291-adcc-1b49d9161b6e,pedestrian_crossing,63974,7.7,10.9,True,3.0.0,TP,"[S] Băng giữa đoạn đường, cắt ngang các làn."
+V3P172,dffb967f-4afc-414f-8e7d-11c60afcebbf,pedestrian_crossing,11770,4.3,9.0,False,3.0.0,TP,"[S] Đi cắt ngang đường qua giao lộ không vạch với tốc độ khoảng 2,5 m/s."
+V3P173,e010e330-4ddc-47b0-aba6-eaf72c5e6e31,pedestrian_crossing,10217,0.1,2.4,True,3.0.0,TP,"[S] Đi cắt ngang các làn ở giao lộ, nối từ vạch qua đường."
+V3P174,e3eae8f8-61e6-497c-9aa1-7b71e6f8ffa2,pedestrian_crossing,164345,0.3,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P175,e3fffdd5-1b36-4291-8f5e-dd971dc676e9,pedestrian_crossing,46268,3.4,9.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P176,e49ac302-d6ac-456e-8a75-cee6446c3790,pedestrian_crossing,37153,2.5,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P177,e78a99ea-1782-4b05-8fa7-dcad706cb113,pedestrian_crossing,60683,0.0,9.6,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P178,e805d8d3-63be-49f5-9df0-1fee0bc1ec95,pedestrian_crossing,61425,0.1,9.0,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P179,e805d8d3-63be-49f5-9df0-1fee0bc1ec95,pedestrian_crossing,61278,0.2,2.1,True,3.0.0,?,"[S] Đi chéo ngắn ở góc giao lộ giữa hai vạch qua đường, không rõ đang ở trên phần xe chạy hay cắt qua góc lề."
+V3P180,e9368f69-6d96-45e3-8688-3f5680278a2a,pedestrian_crossing,26190,0.2,5.1,True,3.0.0,TP,"[S] Băng ngang đường dọc tại giao lộ không vạch, cắt các làn."
+V3P181,e9bd9a80-3640-4fcb-b2c2-99433bbae4dd,pedestrian_crossing,87240,8.3,10.8,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt vào các làn."
+V3P182,ec65456e-60ca-4634-b378-9664d19e662b,pedestrian_crossing,35894,8.3,10.8,True,3.0.0,?,"[S] Đi cắt ngang qua vạch qua đường theo hướng song song làn đường dọc ở góc, chỉ mới tiến sát đường ngang nên không rõ có đang băng qua."
+V3P183,eddd1b2f-17fa-4b3e-beed-dc795cdbb17f,pedestrian_crossing,171618,4.5,9.1,False,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P184,eddd1b2f-17fa-4b3e-beed-dc795cdbb17f,pedestrian_crossing,171681,5.8,7.8,False,3.0.0,TP,"[S] Đi trên vạch qua đường hơn 2 m, cắt ngang làn."
+V3P185,f0b34e25-8cda-4e0a-8193-603f315d4b24,pedestrian_crossing,22368,5.0,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P186,f1e3e619-d5e3-4fe0-80bf-0494471a0170,pedestrian_crossing,111588,0.1,4.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P187,f2ba298d-1a84-4c2a-bd76-0520fb77c2c2,pedestrian_crossing,133463,3.1,5.9,False,3.0.0,TP,"[S] Trong cửa sổ đi trên vạch qua đường khoảng 2,4 m, cắt qua vạch làn."
+V3P188,f3e33438-dc12-4128-8da4-d2f8c3fbc428,pedestrian_crossing,11899,6.5,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P189,f408b5c7-ceb2-44cf-824b-b9c71ef51937,pedestrian_crossing,21749,1.1,10.4,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P190,f423a7d3-fd27-4e1e-b9cb-8ef2cf48a32c,pedestrian_crossing,914,0.0,2.8,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang làn."
+V3P191,f4d02e5e-488b-48c1-9610-814dd04862f0,pedestrian_crossing,135079,3.1,5.4,False,3.0.0,FP,"[S] Đi dọc mép tây của đường, song song các làn và ngoài phần xe chạy, chỉ lướt qua đầu vạch qua đường."
+V3P192,f6a414fb-b7e3-4502-8890-e72945024922,pedestrian_crossing,15116,8.0,10.6,True,3.0.0,FP,"[S] Đi dọc mép đông ngoài phần xe chạy, song song làn đường và chỉ lướt qua đầu vạch qua đường."
+V3P193,f8f212b2-71a2-4029-8376-b727a6f2d8df,pedestrian_crossing,39683,0.0,6.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."
+V3P194,f99978de-f054-443b-a531-4cb61e5e8d24,pedestrian_crossing,93532,8.9,10.9,True,3.0.0,TP,"[S] Đi trên vạch qua đường khoảng 2,5 m, cắt vào làn."
+V3P195,fbf03a40-da52-4154-a2aa-0b348752cc74,pedestrian_crossing,108983,2.3,5.2,False,3.0.0,TP,"[S] Băng ngang đường cạnh giao lộ, cắt qua vạch làn."
+V3P196,fd2d52ca-1599-42b0-92d6-5807cf097988,pedestrian_crossing,168728,0.4,3.7,True,3.0.0,TP,"[S] Đi trên vạch qua đường khoảng 2,5 m, cắt ngang làn."
+V3P197,fd39793d-bd6d-4ebd-b020-9dfe7abe13a9,pedestrian_crossing,198881,2.0,3.7,False,3.0.0,TP,"[S] Đi trên vạch qua đường khoảng 2 m, đang ở giữa các làn."
+V3P198,fd39793d-bd6d-4ebd-b020-9dfe7abe13a9,pedestrian_crossing,198895,2.5,4.5,False,3.0.0,TP,"[S] Đi trên vạch qua đường hơn 2 m, cắt ngang làn."
+V3P199,fd39793d-bd6d-4ebd-b020-9dfe7abe13a9,pedestrian_crossing,198936,5.6,10.8,True,3.0.0,TP,"[S] Đi trên vạch qua đường, cắt ngang các làn."

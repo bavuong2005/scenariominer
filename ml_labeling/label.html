@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Gán nhãn tình huống</title>
+<style>
+:root{--ink:#1f2933;--mute:#6b7280;--line:#e1e4e8;--o:#2563eb;--a:#dc2626;--b:#ea8a00}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;display:flex;flex-direction:column;font:14px/1.4 system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#f6f7f9}
+.bar{display:flex;gap:14px;align-items:center;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
+select,button{font:inherit;padding:4px 10px;border:1px solid #cbd2d9;border-radius:6px;background:#fff;cursor:pointer}
+.sp{flex:1}.mute{color:var(--mute)}
+#q{font-size:16px;font-weight:600}
+#q i{font-style:normal}.ca{color:var(--a)}.co{color:var(--o)}.cb{color:var(--b)}
+#wrap{flex:1;position:relative;min-height:0}
+canvas{position:absolute;inset:0;width:100%;height:100%;background:#e9ecef;cursor:grab}
+#msg{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font-size:18px;color:var(--mute);background:#f6f7f9}
+#tl{position:relative;height:26px;background:#fff;border-top:1px solid var(--line);cursor:pointer}
+#tl div{position:absolute;top:0;bottom:0}#evb{background:#fcd9a8}#cur{width:2px;background:#111}
+.lab{padding:8px 22px;font-size:15px}
+.lab.on[data-v=dung]{background:#16a34a;color:#fff}.lab.on[data-v=sai]{background:#dc2626;color:#fff}.lab.on[data-v=khong_ro]{background:#d97706;color:#fff}
+#agent b.dung{color:#15803d}#agent b.sai{color:#b91c1c}#agent b.khong_ro{color:#b45309}
+kbd{background:#eef0f3;border:1px solid #d5d9de;border-radius:4px;padding:0 5px;font-size:12px}
+#err{color:#b91c1c;font-weight:600}
+</style></head><body>
+<div class="bar">
+  <select id="type"></select>
+  <select id="filter"><option value="todo">Chưa duyệt</option><option value="all">Tất cả</option>
+    <option value="unsure">Agent không rõ</option><option value="diff">Tôi khác agent</option>
+    <option value="dung">Tôi: đúng</option><option value="sai">Tôi: sai</option><option value="khong_ro">Tôi: không rõ</option></select>
+  <span id="q"></span><span class="sp"></span><span id="err"></span><span id="prog" class="mute"></span>
+</div>
+<div id="wrap"><canvas id="cv"></canvas><div id="msg"></div></div>
+<div id="tl"><div id="evb"></div><div id="cur"></div></div>
+<div class="bar">
+  <button class="lab" data-v="dung">1 · Đúng</button><button class="lab" data-v="sai">2 · Sai</button><button class="lab" data-v="khong_ro">3 · Không rõ</button>
+  <span id="agent"></span><span class="sp"></span>
+  <span class="mute"><kbd>←</kbd> <kbd>→</kbd> chuyển ca · <kbd>Space</kbd> dừng/phát · <kbd>↑</kbd> <kbd>↓</kbd> tốc độ · <kbd>0</kbd> xóa nhãn · <kbd>F</kbd> vừa khung · lăn chuột: phóng to</span>
+</div>
+<script>
+const TYPES = {
+  cut_in_1: ["Cut-in (1500 ca đầu)", '<i class="ca">Xe đỏ</i> có chen vào ngay trước <i class="co">xe xanh</i> không?'],
+  cut_in_2: ["Cut-in (517 ca cuối)", '<i class="ca">Xe đỏ</i> có chen vào ngay trước <i class="co">xe xanh</i> không?'],
+  hard_braking: ["Phanh gấp", '<i class="ca">Xe đỏ</i> có phanh gấp, ảnh hưởng <i class="co">xe xanh</i> phía sau không?'],
+  pedestrian_crossing: ["Người đi bộ", '<i class="ca">Người đỏ</i> có băng qua ngay trước <i class="co">xe xanh</i> không?'],
+  oncoming_intrusion: ["Lấn làn ngược chiều", '<i class="ca">Xe đỏ</i> có lấn sang làn ngược chiều, lao về phía <i class="co">xe xanh</i> không?'],
+  cut_out: ["Cut-out", '<i class="ca">Xe đỏ</i> có tách sang bên, để lộ <i class="cb">xe cam</i> chậm/đứng trước <i class="co">xe xanh</i> không?'],
+};
+const VN = {dung:"Đúng", sai:"Sai", khong_ro:"Không rõ"}, COL = {a:"#dc2626", o:"#2563eb", b:"#ea8a00"};
+const DIM = {vehicle:[46,19], bus:[110,26], motorcyclist:[20,8], cyclist:[18,6], pedestrian:[6,6]};
+const $ = id => document.getElementById(id), cv = $("cv"), g = cv.getContext("2d");
+let kind = localStorage.getItem("ml_type") || "cut_in_1", all = [], list = [], pos = 0, V = null, t = 0, play = true, speed = 1, view = null, last = 0, token = 0;
+const cache = new Map();
+
+for (const k in TYPES) $("type").add(new Option(TYPES[k][0], k));
+if (!TYPES[kind]) kind = "cut_in_1";
+$("type").value = kind;
+$("type").onchange = e => { kind = e.target.value; localStorage.setItem("ml_type", kind); e.target.blur(); load(); };
+$("filter").onchange = e => { e.target.blur(); relist(); };
+document.querySelectorAll(".lab").forEach(b => b.onclick = () => { b.blur(); label(b.dataset.v); });
+
+async function load(){
+  all = await (await fetch("/api/cases/" + kind)).json(); cache.clear();
+  $("q").innerHTML = TYPES[kind][1];
+  if ($("filter").value === "todo" && all.length && all.every(c => c.label)) $("filter").value = "all";
+  relist();
+}
+function relist(){
+  const f = $("filter").value;
+  list = all.filter(c => f === "all" || (f === "todo" ? !c.label : f === "unsure" ? c.agent === "khong_ro" : f === "diff" ? c.label && c.agent && c.label !== c.agent : c.label === f));
+  pos = 0; show();
+}
+async function viz(c){
+  if (!cache.has(c.id)) cache.set(c.id, fetch("/api/viz/" + c.id).then(r => r.ok ? r.json() : null).catch(() => null));
+  return cache.get(c.id);
+}
+async function show(){
+  const c = list[pos], my = ++token;
+  status();
+  $("msg").style.display = c ? "none" : "flex";
+  if (!c){ V = null; $("msg").textContent = all.length ? "Không còn ca nào trong bộ lọc này." : "Loại này không có ca nào."; $("agent").textContent = ""; return; }
+  const d = await viz(c); if (my !== token) return;
+  V = d; if (!V){ $("msg").style.display = "flex"; $("msg").textContent = "Không đọc được hình của ca " + c.id; return; }
+  for (const tr of V.tracks) if (tr.c && tr.f.length === 2 && tr.x.length >= 2){ const [s, st] = tr.f; tr.f = tr.x.map((_, i) => s + i*st); tr.c = 0; }
+  t = Math.max(V.lo, V.ev[0] - 30); play = true; fit();
+  for (let i = 1; i <= 3; i++) if (list[pos + i]) viz(list[pos + i]);
+}
+function status(){
+  const c = list[pos], n = all.filter(x => x.label).length;
+  $("prog").textContent = (c ? `${c.id} · ca ${pos + 1}/${list.length} · ` : "") + `đã duyệt ${n}/${all.length}`;
+  document.querySelectorAll(".lab").forEach(b => b.classList.toggle("on", !!c && c.label === b.dataset.v));
+  const a = $("agent"); a.textContent = "";
+  if (c && c.agent){ const b = document.createElement("b"); b.className = c.agent; b.textContent = VN[c.agent] || c.agent; a.append("Agent: ", b, c.reason ? " — " + c.reason : ""); }
+}
+async function label(v){
+  const c = list[pos]; if (!c) return;
+  const old = c.label; c.label = v; status();
+  try {
+    const r = await fetch("/api/label", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({id:c.id, label:v})});
+    if (!r.ok) throw 0; $("err").textContent = "";
+  } catch { c.label = old; status(); $("err").textContent = "CHƯA LƯU ĐƯỢC: label.py đã dừng?"; return; }
+  if (v && list[pos] === c) go(1);
+}
+function go(d){ const p = pos + d; if (p < 0) return; if (p >= list.length){ if (d > 0 && $("filter").value === "todo") relist(); return; } pos = p; show(); }
+
+function at(tr, f){
+  const a = tr.f; if (f < a[0] || f > a[a.length - 1]) return null;
+  let i = 0; while (i < a.length - 2 && a[i + 1] <= f) i++;
+  const u = (f - a[i]) / (a[i + 1] - a[i]); if (a[i + 1] - a[i] > 6) return null;
+  const m = k => tr[k][i] + u * (tr[k][i + 1] - tr[k][i]);
+  return [m("x"), m("y"), m("h") * Math.PI / 180];
+}
+function fit(){
+  const xs = [], ys = [];
+  for (const tr of V.tracks) if (tr.r) tr.f.forEach((f, i) => { if (f >= V.ev[0] - 20 && f <= V.ev[1] + 20){ xs.push(tr.x[i]); ys.push(tr.y[i]); } });
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const k = Math.min(cv.clientWidth / (x1 - x0 + 250), cv.clientHeight / (y1 - y0 + 200), 1.8);
+  view = {x:(x0 + x1)/2, y:(y0 + y1)/2, k};
+}
+const P = (x, y) => [cv.clientWidth/2 + (x - view.x)*view.k, cv.clientHeight/2 - (y - view.y)*view.k];
+function path(a, rev){ const n = a.length; for (let i = 0; i < n; i += 2){ const j = rev ? n - 2 - i : i, [x, y] = P(a[j], a[j+1]); (i || rev) ? g.lineTo(x, y) : g.moveTo(x, y); } }
+function draw(){
+  const r = devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
+  if (cv.width !== Math.round(w*r) || cv.height !== Math.round(h*r)){ cv.width = Math.round(w*r); cv.height = Math.round(h*r); }
+  g.setTransform(r,0,0,r,0,0); g.clearRect(0,0,w,h); if (!V || !view) return;
+  for (const [ty, L, R] of V.lanes){
+    g.beginPath(); path(L); path(R, true); g.closePath(); g.fillStyle = ty === 2 ? "#d3dfd0" : ty ? "#cfd4db" : "#c2c8d0"; g.fill();
+    g.beginPath(); path(L); g.strokeStyle = "#f8fafc"; g.lineWidth = 1.2; g.stroke(); g.beginPath(); path(R); g.stroke();
+  }
+  for (const c of V.cw){ g.beginPath(); path(c); g.closePath(); g.fillStyle = "rgba(255,255,255,.6)"; g.fill(); }
+  for (const tr of V.tracks) if (tr.r){
+    for (const [lo, hi, lw, al] of [[V.lo, V.hi, 1.5, .5], [V.ev[0], V.ev[1], 4, .45]]){
+      g.beginPath(); let on = false; tr.f.forEach((f, i) => { if (f < lo || f > hi) return; const [x, y] = P(tr.x[i], tr.y[i]); on ? g.lineTo(x, y) : g.moveTo(x, y); on = true; });
+      g.strokeStyle = COL[tr.r]; g.lineWidth = lw; g.globalAlpha = al; g.stroke(); g.globalAlpha = 1;
+    }
+  }
+  for (const pass of [0, 1]) for (const tr of V.tracks){
+    if (!!tr.r !== !!pass) continue; const s = at(tr, t); if (!s) continue;
+    const [x, y] = P(s[0], s[1]), dim = DIM[tr.k], ped = tr.k === "pedestrian";
+    g.fillStyle = tr.r ? COL[tr.r] : ped ? "#7c3aed" : dim ? "#7b8694" : "#b6bec8";
+    if (ped || !dim){ g.beginPath(); g.arc(x, y, ped ? Math.max((tr.r ? 5 : 4)*view.k, tr.r ? 6 : 3.5) : 3, 0, 7); g.fill(); if (tr.r){ g.strokeStyle = "#fff"; g.lineWidth = 1.5; g.stroke(); } continue; }
+    g.save(); g.translate(x, y); g.rotate(-s[2]); const l = dim[0]*view.k, b = Math.max(dim[1]*view.k, 4);
+    g.fillRect(-l/2, -b/2, l, b); g.fillStyle = "rgba(255,255,255,.85)"; g.fillRect(l/2 - Math.max(l*.18, 2), -b/2 + 1, Math.max(l*.12, 1.5), b - 2); g.restore();
+  }
+  if (t >= V.ev[0] && t <= V.ev[1]){ g.strokeStyle = "#f08c2e"; g.lineWidth = 6; g.strokeRect(0, 0, w, h); }
+  g.fillStyle = "#1f2933"; g.font = "13px system-ui"; g.fillText(`${(t/10).toFixed(1)} s  ×${speed}${play ? "" : "  (dừng)"}`, 12, h - 12);
+  const m = 10*view.k*10; g.fillRect(w - m - 14, h - 14, m, 2); g.fillText("10 m", w - m - 14, h - 20);
+  const pc = f => 100*(f - V.lo)/(V.hi - V.lo) + "%";
+  $("evb").style.left = pc(V.ev[0]); $("evb").style.width = 100*(V.ev[1] - V.ev[0])/(V.hi - V.lo) + "%"; $("cur").style.left = pc(t);
+}
+function tick(now){ const dt = Math.min(now - last, 100); last = now; if (V && play){ t += dt/100*speed; if (t > V.hi) t = V.lo; } draw(); requestAnimationFrame(tick); }
+addEventListener("keydown", e => {
+  if (e.ctrlKey || e.altKey || e.metaKey || e.target.tagName === "SELECT") return;
+  const k = e.key;
+  if (e.repeat && "1230".includes(k)) return;
+  if (k === "1") label("dung"); else if (k === "2") label("sai"); else if (k === "3") label("khong_ro"); else if (k === "0") label(null);
+  else if (k === "ArrowRight") go(1); else if (k === "ArrowLeft") go(-1); else if (k === " ") play = !play;
+  else if (k === "ArrowUp") speed = Math.min(speed*2, 4); else if (k === "ArrowDown") speed = Math.max(speed/2, .25);
+  else if (k === "f" || k === "F") V && fit(); else return;
+  e.preventDefault();
+});
+cv.onwheel = e => { if (!view) return; e.preventDefault(); const z = e.deltaY < 0 ? 1.15 : 1/1.15, dx = e.offsetX - cv.clientWidth/2, dy = e.offsetY - cv.clientHeight/2; view.x += dx/view.k*(1 - 1/z); view.y -= dy/view.k*(1 - 1/z); view.k *= z; };
+cv.onpointerdown = e => cv.setPointerCapture(e.pointerId);
+cv.onpointermove = e => { if (e.buttons & 1 && view){ view.x -= e.movementX/view.k; view.y += e.movementY/view.k; } };
+$("tl").onpointerdown = $("tl").onpointermove = e => { if (V && e.buttons & 1){ const r = $("tl").getBoundingClientRect(); t = V.lo + Math.min(Math.max((e.clientX - r.left)/r.width, 0), 1)*(V.hi - V.lo); play = false; } };
+load(); requestAnimationFrame(tick);
+</script></body></html>

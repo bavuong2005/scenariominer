@@ -1,0 +1,27 @@
+services:
+  api:
+    environment:
+      CARLA_REVIEW_ENABLED: "true"
+
+  carla-worker:
+    environment:
+      CARLA_HOST: carla-server
+      CARLA_PORT: "2000"
+    depends_on:
+      carla-server:
+        condition: service_started
+
+  carla-server:
+    profiles: ["carla"]
+    image: carlasim/carla:0.9.16
+    command: ["bash", "CarlaUE4.sh", "-RenderOffScreen", "-nosound", "-quality-level=${CARLA_QUALITY_LEVEL:-Low}"]
+    environment:
+      NVIDIA_DRIVER_CAPABILITIES: all
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: "on-failure:2"

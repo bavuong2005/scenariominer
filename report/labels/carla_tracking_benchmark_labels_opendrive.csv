@@ -1,0 +1,10 @@
+scenario_id,scene_id,event_type,clip_file,human_label,note
+b5_cut_in_0019,2eb20118-b877-40cd-882d-365e0d29cdd8,cut_in,b5_cut_in_0019_opendrive_chase.mp4,match,
+b5_cut_in_0030,b9b1a54a-cb1e-432c-9ae9-ed44702a0c4b,cut_in,b5_cut_in_0030_opendrive_chase.mp4,match,
+b5_cut_in_0015,27c09020-f659-48e6-b4f4-be793fab1dcf,cut_in,b5_cut_in_0015_opendrive_chase.mp4,match,
+b5_cut_in_0025,53b3a8c2-9c92-4f60-a30e-070d51d30561,cut_in,b5_cut_in_0025_opendrive_chase.mp4,match,
+b5_hard_braking_0003,0a7981e1-54be-40c0-a4b1-c30551c8c986,hard_braking,b5_hard_braking_0003_opendrive_chase.mp4,mismatch,
+b5_hard_braking_0026,541e3177-b41f-4ec1-be4e-a11c1eee8dab,hard_braking,b5_hard_braking_0026_opendrive_chase.mp4,match,
+b5_pedestrian_crossing_0017,2dd9de23-293e-4737-af7b-050f9f541274,pedestrian_crossing,b5_pedestrian_crossing_0017_opendrive_chase.mp4,match,
+b5_cut_out_0000,00f87aa6-facd-4a4c-97d0-a54fb8034d01,cut_out,b5_cut_out_0000_opendrive_chase.mp4,match,
+b5_cut_out_0004,0ba5f37c-1800-4b33-8e71-6ec1fc384337,cut_out,b5_cut_out_0004_opendrive_chase.mp4,match,

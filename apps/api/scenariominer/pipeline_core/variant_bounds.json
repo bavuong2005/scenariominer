@@ -1,0 +1,82 @@
+{
+  "version": "1.2.0",
+  "relative_policy": {
+    "min_factor": 0.0,
+    "max_factor": 2.0,
+    "min_span_by_unit": {
+      "s": 2.0,
+      "m": 10.0,
+      "m/s": 5.0
+    }
+  },
+  "cut_in": {
+    "parameters": {
+      "start_time": { "min": 0.5, "max": 10.0, "unit": "s" },
+      "lane_change_duration": { "min": 1.5, "max": 6.0, "unit": "s" },
+      "initial_gap": { "min": 5.0, "max": 50.0, "unit": "m" },
+      "ego_speed": { "min": 2.0, "max": 30.0, "unit": "m/s" },
+      "actor_speed": { "min": 1.0, "max": 30.0, "unit": "m/s" }
+    },
+    "constraints": {
+      "max_action_end_s": 15.0,
+      "max_estimated_travel_m": 120.0
+    }
+  },
+  "hard_braking": {
+    "parameters": {
+      "start_time": { "min": 0.5, "max": 10.0, "unit": "s" },
+      "speed_before": { "min": 3.0, "max": 35.0, "unit": "m/s" },
+      "speed_after": { "min": 0.0, "max": 30.0, "unit": "m/s" },
+      "brake_duration": { "min": 0.5, "max": 8.0, "unit": "s" },
+      "ego_speed": { "min": 2.0, "max": 35.0, "unit": "m/s" },
+      "initial_gap": { "min": 5.0, "max": 60.0, "unit": "m" }
+    },
+    "constraints": {
+      "min_speed_drop_mps": 1.0,
+      "recommended_min_decel_mps2": 2.0,
+      "max_decel_mps2": 8.0
+    }
+  },
+  "pedestrian_crossing": {
+    "parameters": {
+      "start_time": { "min": 0.5, "max": 10.0, "unit": "s" },
+      "ego_speed": { "min": 2.0, "max": 25.0, "unit": "m/s" },
+      "pedestrian_speed": { "min": 0.4, "max": 3.0, "unit": "m/s" },
+      "initial_distance": { "min": 5.0, "max": 60.0, "unit": "m" },
+      "crossing_duration": { "min": 1.0, "max": 12.0, "unit": "s" }
+    },
+    "constraints": {
+      "min_crossing_distance_m": 2.0,
+      "max_action_end_s": 18.0
+    }
+  },
+  "oncoming_intrusion": {
+    "parameters": {
+      "initial_gap": { "min": 5.0, "max": 150.0, "unit": "m" },
+      "ego_speed": { "min": 2.0, "max": 30.0, "unit": "m/s" },
+      "actor_speed": { "min": 3.0, "max": 30.0, "unit": "m/s" }
+    },
+    "constraints": {}
+  },
+  "cut_out": {
+    "parameters": {
+      "start_time": { "min": 0.5, "max": 10.0, "unit": "s" },
+      "lane_change_duration": { "min": 1.5, "max": 6.0, "unit": "s" },
+      "initial_gap": { "min": 5.0, "max": 60.0, "unit": "m" },
+      "obstacle_gap": { "min": 10.0, "max": 120.0, "unit": "m" },
+      "ego_speed": { "min": 2.0, "max": 30.0, "unit": "m/s" },
+      "actor_speed": { "min": 1.0, "max": 30.0, "unit": "m/s" }
+    },
+    "constraints": {
+      "max_action_end_s": 15.0,
+      "min_obstacle_beyond_actor_m": 5.0
+    }
+  },
+  "_sources": {
+    "lane_change_duration.min": "Cận dưới vật lý cho làn 3.5 m với mu=0.8 trong physics_limits.json: sqrt(3.5 * pi^2 / (2 * 0.8 * 9.81)) ≈ 1.484 s -> làm tròn 1.5 s.",
+    "hard_braking.constraints.max_decel_mps2": "Khớp cứng PHYSICS_LIMITS.vehicle.decel_max = 8.0 m/s².",
+    "pedestrian_speed.max": "Khớp cứng PHYSICS_LIMITS.pedestrian.speed_max = 3.0 m/s.",
+    "actor_speed, hard_braking.ego_speed, hard_braking.initial_gap": "R45: tham số đầu vào mới cho lô và gợi ý LLM. Trần tốc độ như tham số tốc độ cùng loại; khoảng cách tối thiểu 5 m tránh chồng hình (VEH_LEN 4,5 m).",
+    "initial_gap, initial_distance, max_estimated_travel_m": "Tránh chồng hình khởi tạo (VEH_LEN=4.5 m) và giữ vừa đoạn trình diễn Town05 road 34 (TOWN_START=123.278 m)."
+  }
+}
