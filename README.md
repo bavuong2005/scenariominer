@@ -8,9 +8,9 @@ ScenarioMiner extracts safety-critical driving events from public **Argoverse 2 
 
 ## Demo Walkthrough
 
-[![ScenarioMiner Demo Video](https://img.youtube.com/vi/yuP5mzNNAA8/maxresdefault.jpg)](https://www.youtube.com/watch?v=yuP5mzNNAA8)
+[![ScenarioMiner Demo Video](https://img.youtube.com/vi/_VAdMDVFvl4/maxresdefault.jpg)](https://www.youtube.com/watch?v=_VAdMDVFvl4)
 
-> **Watch on YouTube:** [Full Platform Demo (Vietnamese narration — UI, 2D replay & 3-angle CARLA OpenDRIVE review)](https://www.youtube.com/watch?v=yuP5mzNNAA8)
+> **Watch on YouTube:** [Full Platform Demo (Vietnamese narration — UI, 2D replay & 3-angle CARLA OpenDRIVE review)](https://www.youtube.com/watch?v=_VAdMDVFvl4)
 
 ---
 
